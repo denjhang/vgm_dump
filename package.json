@@ -1,0 +1,22 @@
+{
+  "name": "vgm-dump",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mapper 666 audio diagnostics and NSF export for user-provided NES files",
+  "engines": { "node": ">=24.2.0" },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "test": "node --test",
+    "probe": "node src/probe.mjs",
+    "trace": "node src/trace.mjs 49 48000",
+    "compare": "node src/compare.mjs",
+    "build": "node src/build.mjs",
+    "export": "npm run trace && npm run compare && npm run build",
+    "samples": "node src/sample_trace.mjs && node src/samples.mjs",
+    "partita": "node src/partita.mjs && node src/check-partita.mjs"
+  },
+  "dependencies": {
+    "jsnes": "2.1.0"
+  }
+}
