@@ -1,5 +1,23 @@
 # vgm_dump
 
+从本地游戏文件提取 VGM 和 NSF，检查芯片指令、曲目署名及循环。成品和便携源码工具可在 [GitHub Releases](https://github.com/denjhang/vgm_dump/releases) 分别下载。
+
+## VGM 曲包与工具
+
+v0.2.0 提供 18 个曲包，合计 393 个音乐与音效条目。各包包含 VGZ、M3U、英文说明和截图。播放时请先解压，再打开 M3U。各版音源和音效分开打包。
+
+使用 Python 3.10 或更高版本。以下命令从仓库根目录运行。
+
+```sh
+python scripts/vgmkit --help
+python scripts/vgmkit verify Lagrange_Point_Music_Player_MSX2.zip
+python scripts/vgmkit extract lag LAGRANGEPOINT_MusicPlayer.dsk out-lag
+```
+
+核对及重打包支持全部 18 套。独立提取支持 5 款游戏的 6 套输出，详见 [工具说明与版本范围](docs/vgmkit.md)。
+
+## Mapper 666 与 NSF
+
 用本地 NES ROM 分析 Mapper 666 音频驱动，导出可独立播放的 NSF，并对照原驱动检查声部与循环。
 
 目前的曲目导出适配《月下夜想曲》NES 移植版 **Enhanced v0.836**，整文件 CRC32 为 `40351EB5`。同一份 ROM 包含 Expansion 和 2A03 两套配乐，各 49 个 Sound Test 条目。通用文件检查器还可以读取其他 NES、NSF 和 NSFe 文件。
@@ -46,4 +64,4 @@ npm run export
 
 ## 仓库内容
 
-`src/` 存放分析和转换代码，`scripts/` 存放依赖准备脚本，`test/` 存放测试，`docs/` 存放技术笔记。仓库不附带游戏 ROM、模拟器安装包、第三方音频模块、配乐或采样。生成文件均保留在本地。
+`src/` 存放 NSF 工具，`scripts/vgmkit/` 存放 VGM 工具和发行曲目索引，`test/` 存放测试，`docs/` 存放技术笔记。仓库和发行附件不含游戏 ROM。Z80 核心来自 [superzazu/z80](https://github.com/superzazu/z80)，附带[原始许可](scripts/vgmkit/z80/LICENSE)。

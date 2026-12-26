@@ -31,3 +31,5 @@ node_modules/
 *.exe
 *.key
 *.pem
+__pycache__/
+*.pyc

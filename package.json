@@ -1,9 +1,9 @@
 {
   "name": "vgm-dump",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
-  "description": "Mapper 666 audio diagnostics and NSF export for user-provided NES files",
+  "description": "VGM capture and package verification, Mapper 666 diagnostics and NSF export",
   "engines": { "node": ">=24.2.0" },
   "scripts": {
     "setup": "node scripts/setup.mjs",
