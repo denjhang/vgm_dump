@@ -7162,5 +7162,4264 @@
         "sha256": "d20395136cef534b3408244646525ac4f1e6bc54240f42952497395f8e739ab5"
       }
     ]
+  },
+  "ffs": {
+    "folder": "Fatal Fury Special (Game Gear)",
+    "screenshot": true,
+    "extras": {
+      "Fatal Fury Special.m3u": "87ea408f8e28a6ec65c8745121afbb366e082a74fc44445339c183032d64aa8e",
+      "Fatal Fury Special.png": "84ecec2ef5b5bb8bc2fea8500a01c5526d9f89978dfa05084c0eea36a3136b90",
+      "Fatal Fury Special.txt": "efd8fc778d70b91e0a187dabc6578ceb859157f66bf5a8cb02a4da0380294c5e"
+    },
+    "tracks": [
+      {
+        "id": 18,
+        "filename": "01 Fatal Fury Special (Title).vgz",
+        "gd3": [
+          "Fatal Fury Special (Title)",
+          "餓狼伝説ＳＰＥＣＩＡＬ",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 91h -> 92h | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "a8f5118d405f66f586b92c31f6091eeb026e16765c2dd32dfbcefb7af4d5250e",
+        "frames": 605,
+        "loop_frame": -1
+      },
+      {
+        "id": 9,
+        "filename": "02 Player Select.vgz",
+        "gd3": [
+          "Player Select",
+          "プレイヤーセレクト",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 89h | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "ea9cb2b4e5bba397dc2076cab21603f480742781fde07ed440bb319335e6a122",
+        "frames": 1263,
+        "loop_frame": 416
+      },
+      {
+        "id": 8,
+        "filename": "03 Versus Screen.vgz",
+        "gd3": [
+          "Versus Screen",
+          "ＶＳスタート",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 88h | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "ce6ab9064ead3e90f197a8d7e711c6f512754852401e2e584507114e7d1638d3",
+        "frames": 259,
+        "loop_frame": -1
+      },
+      {
+        "id": 1,
+        "filename": "04 Kurikinton (Terry Bogard BGM).vgz",
+        "gd3": [
+          "Kurikinton (Terry Bogard BGM)",
+          "クリキントン[テリー・ボガードＢＧＭ]",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 81h | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "0188aa87bec8c7f580d42294625bfcdf27147af38ceef967f4d158a8f584a114",
+        "frames": 3180,
+        "loop_frame": 274
+      },
+      {
+        "id": 13,
+        "filename": "05 Pasta (Andy Bogard BGM).vgz",
+        "gd3": [
+          "Pasta (Andy Bogard BGM)",
+          "パスタ[アンディー・ボガードＢＧＭ]",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 8Dh | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "c7236574268fa1b8fe04bc7fc77d57b222d0e22d9d9134bfa442b7d3a52896d8",
+        "frames": 3360,
+        "loop_frame": 381
+      },
+      {
+        "id": 2,
+        "filename": "06 A New Poem Southern Thailand Wants to Tell (Joe Higashi BGM).vgz",
+        "gd3": [
+          "A New Poem Southern Thailand Wants to Tell (Joe Higashi BGM)",
+          "タイ南部の伝えたい新しい詩[ジョー・ヒガシＢＧＭ]",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 82h | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "a37cbded1c4f1a04c09cc948e70da5078190a5776c757f9451f440c691bd8d58",
+        "frames": 2662,
+        "loop_frame": 36
+      },
+      {
+        "id": 10,
+        "filename": "07 Winner Demo 1.vgz",
+        "gd3": [
+          "Winner Demo 1",
+          "ＷＩＮＮＥＲデモ１",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 8Ah | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "93ad705d738b2b372e45b72168bf5d5e7441a99411a88c8fbcbf73a00ea9b463",
+        "frames": 1217,
+        "loop_frame": 35
+      },
+      {
+        "id": 3,
+        "filename": "08 Flame Dragon God (Mai Shiranui BGM).vgz",
+        "gd3": [
+          "Flame Dragon God (Mai Shiranui BGM)",
+          "炎龍神[不知火舞ＢＧＭ]",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 83h | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "1f15718faf0cbf120a16a621ac7c189753cfe18a13e2d0e1b0f3c06c41a40903",
+        "frames": 2522,
+        "loop_frame": 403
+      },
+      {
+        "id": 16,
+        "filename": "09 Duck Dub Dub ~Duck, You Too~ (Duck King BGM).vgz",
+        "gd3": [
+          "Duck Dub Dub ~Duck, You Too~ (Duck King BGM)",
+          "ＤＵＣＫ ＤＵＢ ＤＵＢ「ダックよおまえもか」［ダック・キングＢＧＭ］",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 90h | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "b493484ae10d7ccc7bdf183f468e717111859a68122453b393130d2c0f1e1586",
+        "frames": 5106,
+        "loop_frame": 10
+      },
+      {
+        "id": 5,
+        "filename": "10 How Many Years Are There in Four Thousand Years of Chinese History (Tung Fu Rue BGM).vgz",
+        "gd3": [
+          "How Many Years Are There in Four Thousand Years of Chinese History? (Tung Fu Rue BGM)",
+          "中国四千年の歴史とはいかに[タン・フー・ルーＢＧＭ]",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 85h | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "d972f06c737adc02e2a9fea61efdb18348853ff0af909a807ba2b1074c7edbe2",
+        "frames": 4475,
+        "loop_frame": 356
+      },
+      {
+        "id": 7,
+        "filename": "11 London March (Billy Kane BGM).vgz",
+        "gd3": [
+          "London March (Billy Kane BGM)",
+          "ロンドンマーチ[ビリー・カーンＢＧＭ]",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 87h | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "6b9905a1e0d9bc492799557c1fb67a727446289938ac05f1956d375daae1c1e9",
+        "frames": 4277,
+        "loop_frame": 265
+      },
+      {
+        "id": 4,
+        "filename": "12 Soy Sauce for Geese (Geese Howard BGM).vgz",
+        "gd3": [
+          "Soy Sauce for Geese (Geese Howard BGM)",
+          "ギースにしょうゆ[ギース・ハワードＢＧＭ]",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 84h | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "9197c8e0ee536bd5311b02831e38b2844cfc6b3296425b30fb8dd76baf974739",
+        "frames": 5661,
+        "loop_frame": 1866
+      },
+      {
+        "id": 6,
+        "filename": "13 Ryuuko no Ken Ver. 230000000.0 (Ryo Sakazaki BGM).vgz",
+        "gd3": [
+          "Ryuuko no Ken Ver. 230000000.0 (Ryo Sakazaki BGM)",
+          "龍虎の拳 ＶＥＲ．２３０００００００．０［リョウ・サカザキＢＧＭ］",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 86h | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "0f3d1fd883dab36c21d539dd2507ca99b2d283f4fcfb8864c88a92732f8cfc64",
+        "frames": 3976,
+        "loop_frame": 408
+      },
+      {
+        "id": 14,
+        "filename": "14 Winner Demo 2.vgz",
+        "gd3": [
+          "Winner Demo 2",
+          "ＷＩＮＮＥＲデモ２",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 8Eh | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "196cea4ac4f708f7a4ee3fc8b9b912e8c8e7d79a1b76ad2160682a588bb1f4fa",
+        "frames": 226,
+        "loop_frame": -1
+      },
+      {
+        "id": 15,
+        "filename": "15 More Mission (Staff Roll).vgz",
+        "gd3": [
+          "More Mission (Staff Roll)",
+          "ＭＯＲＥ ＭＩＳＳＩＯＮ［スタッフロール］",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 8Fh | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "575d4aa40a01fd686cf048faa0802da6e89e16c90dc1ab3118bac0358105f33c",
+        "frames": 3166,
+        "loop_frame": 373
+      },
+      {
+        "id": 11,
+        "filename": "16 Continue.vgz",
+        "gd3": [
+          "Continue",
+          "コンティニュー",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 8Bh | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "32c16f272cf5b7b72a1bf88ba39a95441686aea990a608d4f73c1c504b0ee700",
+        "frames": 787,
+        "loop_frame": -1
+      },
+      {
+        "id": 12,
+        "filename": "17 Game Over.vgz",
+        "gd3": [
+          "Game Over",
+          "ゲームオーバー",
+          "Fatal Fury Special",
+          "餓狼伝説スペシャル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Shinsekai Gakkyoku Zatsugidan (original), Kazuyuki Oikawa, Kojiro Mikusa (Game Gear arrangement)",
+          "新世界楽曲雑技団（原曲）, Kazuyuki Oikawa, Kojiro Mikusa（ゲームギア編曲）",
+          "1994-11-25",
+          "Local driver capture",
+          "SOUND 8Ch | USA ROM, original Game Gear PSG driver."
+        ],
+        "sha256": "c268ac8def6f7ab7a9d6a21b3585ca6c5a517259efb37d1308f304d458a0d26c",
+        "frames": 183,
+        "loop_frame": -1
+      }
+    ]
+  },
+  "gga3": {
+    "folder": "GG Aleste 3 (Game Gear)",
+    "screenshot": false,
+    "extras": {
+      "GG Aleste 3.m3u": "218ce88817c2c40090ca1d3501e23b5a5571949462fcd5b5aa305f3641ab8022",
+      "GG Aleste 3.txt": "0061df6f4cd8073eb0acdd669a4a437ed5105cbc06165c30f16b182e06ece4cb"
+    },
+    "tracks": [
+      {
+        "id": 19,
+        "filename": "01 Extend Jingle.vgz",
+        "gd3": [
+          "Extend Jingle",
+          "エクステンド",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "SFX 02 - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "3d1b465b9c53c724f8ee1c51136f195923ba1e6d8fcc7f3250b6f1cf1ac1a229",
+        "frames": 121,
+        "loop_frame": -1
+      },
+      {
+        "id": 1,
+        "filename": "02 Outbreak (Opening).vgz",
+        "gd3": [
+          "Outbreak (Opening)",
+          "Outbreak（オープニング）",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "BGM ID 01h - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "754c49a6eff9b2e2added9a0f08c722863f39a6c99119f5e64363a0abbe9f0d6",
+        "frames": 1072,
+        "loop_frame": -1
+      },
+      {
+        "id": 2,
+        "filename": "03 Hacking Storm (Takeoff ~ Wave 1).vgz",
+        "gd3": [
+          "Hacking Storm (Takeoff ~ Wave 1)",
+          "Hacking Storm（発進～ウェーブ1）",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "BGM ID 02h - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "9ae1007556df9ff197ab5c4516f77c582c4a3bb44bdf032be8a94ade40601e3d",
+        "frames": 5013,
+        "loop_frame": 582
+      },
+      {
+        "id": 3,
+        "filename": "04 Unavoidables (Boss).vgz",
+        "gd3": [
+          "Unavoidables (Boss)",
+          "Unavoidables（ボス）",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "BGM ID 03h - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "6d3233a03ac8a9a9d7d2e3217ae68bf65e99b4441f192415cf2e04949d4abc80",
+        "frames": 3834,
+        "loop_frame": 0
+      },
+      {
+        "id": 4,
+        "filename": "05 Arc Savior (Wave Clear).vgz",
+        "gd3": [
+          "Arc Savior (Wave Clear)",
+          "Arc Savior（ウェーブクリア）",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "BGM ID 04h - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "54d61bc154e62b4be1387d14b7cb76f6f89f3c56bbac19ee11f09e42c7d38710",
+        "frames": 350,
+        "loop_frame": -1
+      },
+      {
+        "id": 5,
+        "filename": "06 Last Messiah (Wave 2).vgz",
+        "gd3": [
+          "Last Messiah (Wave 2)",
+          "Last Messiah（ウェーブ2）",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "BGM ID 05h - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "231d2298a7ae3126a93be97d0161f0852805ff9d3b12e6a0f794b78e8f02e3e2",
+        "frames": 5869,
+        "loop_frame": 0
+      },
+      {
+        "id": 6,
+        "filename": "07 Shudder (Event ~ Boss).vgz",
+        "gd3": [
+          "Shudder (Event ~ Boss)",
+          "Shudder（イベント～ボス）",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "BGM ID 06h - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "672c7ca763ae8fc0716ed49f569334e986f483253bee7c3f178beb4b6c8ac07f",
+        "frames": 4592,
+        "loop_frame": 758
+      },
+      {
+        "id": 7,
+        "filename": "08 Terra Diver (Wave 3).vgz",
+        "gd3": [
+          "Terra Diver (Wave 3)",
+          "Terra Diver（ウェーブ3）",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "BGM ID 07h - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "2ee01dae3772cf618033f834ab2d4e75ce8f8759e8b38b460de2f4a0037a08cc",
+        "frames": 5808,
+        "loop_frame": 0
+      },
+      {
+        "id": 8,
+        "filename": "09 Perfect Rage (Wave 4).vgz",
+        "gd3": [
+          "Perfect Rage (Wave 4)",
+          "Perfect Rage（ウェーブ4）",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "BGM ID 08h - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "02096e46271125917c5fca3caf09080f67d316cc20841f114a39dc88dd404f9c",
+        "frames": 5917,
+        "loop_frame": 15
+      },
+      {
+        "id": 9,
+        "filename": "10 Lunar Crisis (Wave 5-1).vgz",
+        "gd3": [
+          "Lunar Crisis (Wave 5-1)",
+          "Lunar Crisis（ウェーブ5-1）",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "BGM ID 09h - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "f2708ef8d0e4d61f3f07fcb5744c9d7449b421210d17bd15cb9c9ac893133139",
+        "frames": 3097,
+        "loop_frame": 0
+      },
+      {
+        "id": 10,
+        "filename": "11 Dogfighter (Wave 5-2).vgz",
+        "gd3": [
+          "Dogfighter (Wave 5-2)",
+          "Dogfighter（ウェーブ5-2）",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "BGM ID 0Ah - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "1037c72b5da4d37050ef8d935d8183b7b5ccdd14ccce6500f74e5ce9b8a5df21",
+        "frames": 3861,
+        "loop_frame": 0
+      },
+      {
+        "id": 15,
+        "filename": "12 Shadow Dominator (Rival Boss).vgz",
+        "gd3": [
+          "Shadow Dominator (Rival Boss)",
+          "Shadow Dominator（ライバル戦）",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "BGM ID 0Fh - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "cab98877a4276f2909654b24ba9a6b53a5fd0999d8267544d75c2f722f3a0409",
+        "frames": 4479,
+        "loop_frame": 758
+      },
+      {
+        "id": 17,
+        "filename": "13 Redout (Game Over).vgz",
+        "gd3": [
+          "Redout (Game Over)",
+          "Redout（ゲームオーバー）",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "BGM ID 11h - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "e1d62a23c0c3b6d0e63ad6bc2809fe19fcdcf28955e11aad54658034486a32c1",
+        "frames": 294,
+        "loop_frame": -1
+      },
+      {
+        "id": 11,
+        "filename": "14 Whale Cry (Wave 6).vgz",
+        "gd3": [
+          "Whale Cry (Wave 6)",
+          "Whale Cry（ウェーブ6）",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "BGM ID 0Bh - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "85921b4766d0ea8283c52b574c126def3b5bfb5c465bad7f26de4b4c60db1f60",
+        "frames": 5843,
+        "loop_frame": 243
+      },
+      {
+        "id": 12,
+        "filename": "15 Deeper Into Abyss (Wave 7).vgz",
+        "gd3": [
+          "Deeper Into Abyss (Wave 7)",
+          "Deeper Into Abyss（ウェーブ7）",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "BGM ID 0Ch - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "bbdf8b50b84690587cbc55c19ddffd483e659d2042d2029b2dd96c966b8b266f",
+        "frames": 7910,
+        "loop_frame": 495
+      },
+      {
+        "id": 13,
+        "filename": "16 D (Final Boss).vgz",
+        "gd3": [
+          "D (Final Boss)",
+          "D（最終ボス）",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "BGM ID 0Dh - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "c073c8911671e8a005e72938355073a2b25d70751411d2ec00073574fd0f58be",
+        "frames": 3460,
+        "loop_frame": 81
+      },
+      {
+        "id": 14,
+        "filename": "17 Zero-G Tears (Ending).vgz",
+        "gd3": [
+          "Zero-G Tears (Ending)",
+          "Zero-G Tears（エンディング）",
+          "GG Aleste 3",
+          "ＧＧアレスタ３",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Manabu Namiki",
+          "並木学",
+          "2020-12-24",
+          "Local driver capture",
+          "BGM ID 0Eh - GG2SMS v1 driver, matching GG music banks"
+        ],
+        "sha256": "7c1f34076f65efd8d6b2ebd6572fdb0c39879dbdb0088534de8c08df6616beca",
+        "frames": 12194,
+        "loop_frame": 10638
+      }
+    ]
+  },
+  "Heroes of Jin Yong (IBM PC, OPL3)": {
+    "folder": "Heroes of Jin Yong (IBM PC, OPL3)",
+    "screenshot": true,
+    "extras": {
+      "Heroes of Jin Yong.m3u": "8c1b40b4c6fe525e59d89d5f0657ffe05d5030850c9d435758c13ff111129ea7",
+      "Heroes of Jin Yong.png": "0809c26b5ffe384e8ebf65fc7efb71687e3d6db68c17ce443d2d658c9b44a6b8",
+      "Heroes of Jin Yong.txt": "160a4269a55c99156bfaf8f0a8bacc8b7eda8577f563533e0cff9a0cd32060e2"
+    },
+    "tracks": [
+      {
+        "id": 1,
+        "filename": "01 Opening Cinematic.vgz",
+        "gd3": [
+          "Opening Cinematic",
+          "片頭動畫",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "SHOWTIT.BAT pairs TIT2.MOV with TIT.WAV. Original unsigned 8-bit 11025 Hz mono samples via the YM2612 DAC."
+        ],
+        "sha256": "104799fd46a4e98ef431003180c0dcd6e2af889e80493a3eb0fa45adefbaaa9c"
+      },
+      {
+        "id": 2,
+        "filename": "02 Overture - Cliff of Reflection.vgz",
+        "gd3": [
+          "Overture - Cliff of Reflection",
+          "序曲・思過崖",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME17.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "a32efe2998b866a200e10b11b2f6722aeb35b20cc4c628a18364f6f49cba3150"
+      },
+      {
+        "id": 3,
+        "filename": "03 Overworld - Across the Land.vgz",
+        "gd3": [
+          "Overworld - Across the Land",
+          "大地圖之三",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME20.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "6bc265aa98a3d3aab3586e047dc5437b9729df90556fdeab1db7084b12a5c77d"
+      },
+      {
+        "id": 4,
+        "filename": "04 Southern Sage and Northern Clown.vgz",
+        "gd3": [
+          "Southern Sage and Northern Clown",
+          "南賢北醜",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME12.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "cadd2b57504bbfa5dccd8fc893b40a406f7a4ca2ccc8bbc2e10de95e4bdbd5a7"
+      },
+      {
+        "id": 5,
+        "filename": "05 The Inn.vgz",
+        "gd3": [
+          "The Inn",
+          "客棧",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME03.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "b6601e1c8d877ba8988d9a8e004350acf2b74d6b3f78d1dd318a1dc89b647cc2"
+      },
+      {
+        "id": 6,
+        "filename": "06 Overworld - First Journey.vgz",
+        "gd3": [
+          "Overworld - First Journey",
+          "大地圖之一",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME01.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "d91d0cda935657d5fc8d2b4df3c843b034a4a5aeaa539e11c383d9456585e2b6"
+      },
+      {
+        "id": 7,
+        "filename": "07 Battle - Skirmish.vgz",
+        "gd3": [
+          "Battle - Skirmish",
+          "亂戰之一",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME06.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "09a3e07bed8a4ae230ddcc998c3729233bf8dedb9c8bc6f30495464ecdd338dd"
+      },
+      {
+        "id": 8,
+        "filename": "08 Plum Manor.vgz",
+        "gd3": [
+          "Plum Manor",
+          "梅莊",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME02.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "3d469990155510a3e612b3e406de5516ad9b2ed950d09881c7088e58a127c7d7"
+      },
+      {
+        "id": 9,
+        "filename": "09 Kunlun Paradise.vgz",
+        "gd3": [
+          "Kunlun Paradise",
+          "崑崙仙境",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME09.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "51085ff1223a5a781c1b27693aa3f930eaa2f3099af6b04a2e4c720519a68d59"
+      },
+      {
+        "id": 10,
+        "filename": "10 Fuwei Escort Agency.vgz",
+        "gd3": [
+          "Fuwei Escort Agency",
+          "福威鏢局",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME10.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "bf01df7ea2745115690c7a096b2958afc5196bebfaaad29c0e7243a8edebe7e5"
+      },
+      {
+        "id": 11,
+        "filename": "11 Battle - Melee.vgz",
+        "gd3": [
+          "Battle - Melee",
+          "亂戰之二",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME07.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "50c3804e65842f4223a782c3aa5301d54fe7197c7e6f6ec182cd2b35b00e0282"
+      },
+      {
+        "id": 12,
+        "filename": "12 Caves and Tunnels.vgz",
+        "gd3": [
+          "Caves and Tunnels",
+          "山洞",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME13.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "5973fb3410e757eefcf86cdd8c2a049b449829f52c44cdabceec0c45b336069e"
+      },
+      {
+        "id": 13,
+        "filename": "13 White Camel Mountain.vgz",
+        "gd3": [
+          "White Camel Mountain",
+          "白駝山",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME05.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "fb56161ad902e720e935534c4e17b5ebd5687183222b6fd1291a2895b1d6131e"
+      },
+      {
+        "id": 14,
+        "filename": "14 Shaolin Temple.vgz",
+        "gd3": [
+          "Shaolin Temple",
+          "少林寺",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME21.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "4e46e4917644c4195441ef7f30328eee9949a805c218a85f720c404716164c4f"
+      },
+      {
+        "id": 15,
+        "filename": "15 Mount Heng Sect.vgz",
+        "gd3": [
+          "Mount Heng Sect",
+          "恆山派",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME22.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "675b3bf2c2d506f30357f3d20d2777cea10e4034d9ef56969f0a4e5f9c03a947"
+      },
+      {
+        "id": 16,
+        "filename": "16 Chongyang Palace.vgz",
+        "gd3": [
+          "Chongyang Palace",
+          "重陽宮",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME23.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "fb1f343a79103055b3d261b4f620b4dc4b044d0e2c090fdf3cc116952510cb06"
+      },
+      {
+        "id": 17,
+        "filename": "17 Mount Emei Sect.vgz",
+        "gd3": [
+          "Mount Emei Sect",
+          "峨嵋派",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME24.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "62d7ecfd530b67c5c18cdf8d8ff33bf7bf907e484c8c9ccf253d2a8ce33de50d"
+      },
+      {
+        "id": 18,
+        "filename": "18 Battle - Clash.vgz",
+        "gd3": [
+          "Battle - Clash",
+          "亂戰之三",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME08.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "dd623728fb28f8fba4cdd7f0d6007368f276ae836100d5f2c5fe72c202f94d04"
+      },
+      {
+        "id": 19,
+        "filename": "19 Valley of a Hundred Flowers.vgz",
+        "gd3": [
+          "Valley of a Hundred Flowers",
+          "百花谷",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME14.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "cdd985e0f2fa0fbc3524ba92116a3c3b45a5c21d4caf65a22173bbc8d4a5155c"
+      },
+      {
+        "id": 20,
+        "filename": "20 Bright Peak.vgz",
+        "gd3": [
+          "Bright Peak",
+          "光明頂",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME11.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "837c830a4ff8a1331eb7e7d79b25bdfa50b0e3a5c7875ce0d4b03831cae21a19"
+      },
+      {
+        "id": 21,
+        "filename": "21 Overworld - On the Road.vgz",
+        "gd3": [
+          "Overworld - On the Road",
+          "大地圖之二",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME04.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "7c51b1f92591e7232e3f59c206c7048d7bda459ea14ee3c883c96773a9803cb6"
+      },
+      {
+        "id": 22,
+        "filename": "22 Reunion.vgz",
+        "gd3": [
+          "Reunion",
+          "重逢",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME15.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "b8c6d79847dc3dd73c9c5380b03372010815bbcc725d3319c21e3f5b55f88639"
+      },
+      {
+        "id": 23,
+        "filename": "23 Martial Arts Tournament.vgz",
+        "gd3": [
+          "Martial Arts Tournament",
+          "武道大會",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME16.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "53bba79956d9ddfef9d5a40addfcba5edf33b5628ab5d38add5b763cda7b16e2"
+      },
+      {
+        "id": 24,
+        "filename": "24 Finale - Sacred Hall.vgz",
+        "gd3": [
+          "Finale - Sacred Hall",
+          "終曲・聖堂",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME18.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "42d8eaa958a23e4552db3d1d9104647b4bb5aa006db3cec06624ba02fbeff7da"
+      },
+      {
+        "id": 25,
+        "filename": "25 Finale - Epilogue.vgz",
+        "gd3": [
+          "Finale - Epilogue",
+          "終曲之二",
+          "Heroes of Jin Yong",
+          "金庸群俠傳",
+          "IBM PC / AT",
+          "",
+          "Chih-Chan Tsai",
+          "蔡志展",
+          "1996",
+          "denjhang",
+          "GAME19.XMI. Miles AIL 3, SBPRO2.MDI and SAMPLE.OPL."
+        ],
+        "sha256": "1ad97110202e5becf6076106e8ea8775d9610716e15ee267768aefd7ed104e0d"
+      }
+    ]
+  },
+  "If (FM Towns)": {
+    "folder": "If (FM Towns)",
+    "screenshot": true,
+    "extras": {
+      "If.m3u": "fc251eef4a18a080521ab9659338dfbbc8d7e3b230a01c9e40956c6d9c1fcd83",
+      "If.png": "02ddab815f5524c54b3c97694d1aeb2bd3bbd23048f507fd47045fba421d08d0",
+      "If.txt": "f99c13d4dd9a4a64378cf25417a26f82d1cfb86b1709762d37cb8d66462b4edc"
+    },
+    "tracks": [
+      {
+        "id": 1,
+        "filename": "01 Active Software Logo.vgz",
+        "gd3": [
+          "Active Software Logo",
+          "アクティブ ロゴ",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-06-19",
+          "denjhang",
+          "FM Towns logo"
+        ],
+        "sha256": "05d20678b4b71d6de4bc48e22d2458f8e0526ccf16a6f628678fb8083de5d1f9"
+      },
+      {
+        "id": 2,
+        "filename": "02 Main Menu.vgz",
+        "gd3": [
+          "Main Menu",
+          "メインメニュー",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-06-19",
+          "denjhang",
+          "MENU.AME"
+        ],
+        "sha256": "26ac6db825dc1c5fa6885d7d78d86a2c3e59121c3712f3e4ff084ef439275d9f"
+      },
+      {
+        "id": 3,
+        "filename": "03 Scenario Intro.vgz",
+        "gd3": [
+          "Scenario Intro",
+          "シナリオ紹介",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-06-19",
+          "denjhang",
+          "OPEN.AME"
+        ],
+        "sha256": "30db0537b6fb9e82d3586a1c216f7ce5af00426998956085b16b07b046bfb618"
+      },
+      {
+        "id": 4,
+        "filename": "04 BGM 1 [Kazuya's Gloomy Day].vgz",
+        "gd3": [
+          "BGM 1 [Kazuya's Gloomy Day]",
+          "和也君の憂鬱な一日 メインテーマ1",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-06-19",
+          "Local driver capture",
+          "MAIN1_2.AMD - complete cycle"
+        ],
+        "sha256": "ef178f257c4fd2926a99ba1508ddf6ccc3eee2690bf3aeb82ecee93cd7e9c30e"
+      },
+      {
+        "id": 5,
+        "filename": "05 BGM 2 [Kazuya's Gloomy Day].vgz",
+        "gd3": [
+          "BGM 2 [Kazuya's Gloomy Day]",
+          "和也君の憂鬱な一日 メインテーマ2",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-06-19",
+          "denjhang",
+          "H4.AMD"
+        ],
+        "sha256": "c00466aaef8810e4d76f2131b417c27eac10aa8391177941ef9b6b1bc3323ec5"
+      },
+      {
+        "id": 6,
+        "filename": "06 Ending [Kazuya's Gloomy Day].vgz",
+        "gd3": [
+          "Ending [Kazuya's Gloomy Day]",
+          "和也君の憂鬱な一日 エンディングテーマ",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-06-19",
+          "denjhang",
+          "END1.AMD"
+        ],
+        "sha256": "81422745b5790428c76907bec8b57ef1f9249378aa37e95a27d39d82c78696e0"
+      },
+      {
+        "id": 7,
+        "filename": "07 BGM 1 [TriAngle].vgz",
+        "gd3": [
+          "BGM 1 [TriAngle]",
+          "TriAngle メインテーマ1",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-06-19",
+          "denjhang",
+          "MAINX_2.AMD"
+        ],
+        "sha256": "60f86d2672bcf2bf98a02ae2d7c7f9c6231f4b195acd9aded774f66438e7e922"
+      },
+      {
+        "id": 8,
+        "filename": "08 BGM 2 [TriAngle].vgz",
+        "gd3": [
+          "BGM 2 [TriAngle]",
+          "TriAngle メインテーマ2",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-06-19",
+          "denjhang",
+          "HX.AMD"
+        ],
+        "sha256": "b880f59e54c38fb16bf23235178dc818915dc20930cef93944b5b8ea4ea778bc"
+      },
+      {
+        "id": 9,
+        "filename": "09 Ending [TriAngle].vgz",
+        "gd3": [
+          "Ending [TriAngle]",
+          "TriAngle エンディングテーマ",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-06-19",
+          "denjhang",
+          "END4.AMD"
+        ],
+        "sha256": "3c858b2e319e76244ade610d9fa366228db35f54f7b4d311e4cac07756e23795"
+      },
+      {
+        "id": 10,
+        "filename": "10 BGM 1 [Kikyou's Flower].vgz",
+        "gd3": [
+          "BGM 1 [Kikyou's Flower]",
+          "桔梗の花 メインテーマ1",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-06-19",
+          "denjhang",
+          "MAIN3_2.AMD"
+        ],
+        "sha256": "b3a8831b476ce5c25c17e51a4e9b00cba06f53665dbc3364428e62f82b92a772"
+      },
+      {
+        "id": 11,
+        "filename": "11 BGM 2 [Kikyou's Flower].vgz",
+        "gd3": [
+          "BGM 2 [Kikyou's Flower]",
+          "桔梗の花 メインテーマ2",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-06-19",
+          "Local driver capture",
+          "H3.AMD - complete cycle"
+        ],
+        "sha256": "47c74e4a2dfad13aedea227e85e208d1880d1af911255f44ab9485ffb3c2339b"
+      },
+      {
+        "id": 12,
+        "filename": "12 Ending [Kikyou's Flower].vgz",
+        "gd3": [
+          "Ending [Kikyou's Flower]",
+          "桔梗の花 エンディングテーマ",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-06-19",
+          "denjhang",
+          "END3.AMD"
+        ],
+        "sha256": "9fdd5ee29b9b042ff181334af588694b097c32ba9b589c9e271b3fd0679c28e2"
+      },
+      {
+        "id": 13,
+        "filename": "13 BGM 1 [Muddy Rescue Operation].vgz",
+        "gd3": [
+          "BGM 1 [Muddy Rescue Operation]",
+          "マディ救出大作戦 メインテーマ1",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-06-19",
+          "denjhang",
+          "MAIN4_2.AMD"
+        ],
+        "sha256": "06d27bb494e449d2d71a14ef64f23082b9063875216e3c58201805814224ec04"
+      },
+      {
+        "id": 14,
+        "filename": "14 BGM 2 [Muddy Rescue Operation].vgz",
+        "gd3": [
+          "BGM 2 [Muddy Rescue Operation]",
+          "マディ救出大作戦 メインテーマ2",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-06-19",
+          "denjhang",
+          "H1.AMD"
+        ],
+        "sha256": "8057031c4c713270b2349d7ec1d229d2b136ba6ddf9ce28af96d2f3cdd1328ec"
+      },
+      {
+        "id": 15,
+        "filename": "15 Ending [Muddy Rescue Operation].vgz",
+        "gd3": [
+          "Ending [Muddy Rescue Operation]",
+          "マディ救出大作戦 エンディングテーマ",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-06-19",
+          "denjhang",
+          "ENDX.AMD"
+        ],
+        "sha256": "723b800e755242a7805d56fc0026bd2e991810b5ae760ee9f09572f2c938e7c6"
+      },
+      {
+        "id": 16,
+        "filename": "16 Get Any (All 14 Endings - Kazuya).vgz",
+        "gd3": [
+          "Get Any (All 14 Endings - Kazuya)",
+          "get any（和也君の憂鬱な一日・全14エンド達成）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-06-19",
+          "Local driver capture",
+          "FAN.AMD"
+        ],
+        "sha256": "a596c88132c9be819677e84d23cf1a0b7e735a63cc8b66ea1de4f8fc85e108a9"
+      },
+      {
+        "id": 17,
+        "filename": "17 BGM 1 [Kazuya's Gloomy Day] (Extended FM).vgz",
+        "gd3": [
+          "BGM 1 [Kazuya's Gloomy Day] (Extended FM)",
+          "和也君の憂鬱な一日 メインテーマ1（拡張FM）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito, PIYONA (AME)",
+          "与猶啓至, 伊藤康夫, PIYONA（AME）",
+          "1993-06-19",
+          "Local driver capture",
+          "MAIN1_2.AME - By Piyona"
+        ],
+        "sha256": "8a4e9784e7f7d35cd45bedf8f36e2d1d68c4c700e98676d3ba4c29691d7313e0"
+      },
+      {
+        "id": 18,
+        "filename": "18 BGM 2 [Kazuya's Gloomy Day] (Extended FM).vgz",
+        "gd3": [
+          "BGM 2 [Kazuya's Gloomy Day] (Extended FM)",
+          "和也君の憂鬱な一日 メインテーマ2（拡張FM）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito, PIYONA (AME)",
+          "与猶啓至, 伊藤康夫, PIYONA（AME）",
+          "1993-06-19",
+          "Local driver capture",
+          "H4.AME - By Piyona"
+        ],
+        "sha256": "39e22bf828b586b34f891b2e08270517da48a65ac57c480c69515e5c55b3dbad"
+      },
+      {
+        "id": 19,
+        "filename": "19 Ending [Kazuya's Gloomy Day] (Extended FM).vgz",
+        "gd3": [
+          "Ending [Kazuya's Gloomy Day] (Extended FM)",
+          "和也君の憂鬱な一日 エンディングテーマ（拡張FM）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito, PIYONA (AME)",
+          "与猶啓至, 伊藤康夫, PIYONA（AME）",
+          "1993-06-19",
+          "Local driver capture",
+          "END1.AME - By Piyona"
+        ],
+        "sha256": "ba84c93152762a884270ff0323f34c4874c6f113fe06e673a9dfe7da3f7ef4d5"
+      },
+      {
+        "id": 20,
+        "filename": "20 BGM 1 [TriAngle] (Extended FM).vgz",
+        "gd3": [
+          "BGM 1 [TriAngle] (Extended FM)",
+          "TriAngle メインテーマ1（拡張FM）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito, PIYONA (AME)",
+          "与猶啓至, 伊藤康夫, PIYONA（AME）",
+          "1993-06-19",
+          "Local driver capture",
+          "MAINX_2.AME - By Piyona"
+        ],
+        "sha256": "238bfd77bb23f23fd1b1cf17257276e6ec3e78d1125897206554cad5f380d6f0"
+      },
+      {
+        "id": 21,
+        "filename": "21 BGM 2 [TriAngle] (Extended FM).vgz",
+        "gd3": [
+          "BGM 2 [TriAngle] (Extended FM)",
+          "TriAngle メインテーマ2（拡張FM）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito, PIYONA (AME)",
+          "与猶啓至, 伊藤康夫, PIYONA（AME）",
+          "1993-06-19",
+          "Local driver capture",
+          "HX.AME - By Piyona"
+        ],
+        "sha256": "37775811311582c049ee7d6b6eb63f6a60ae2bf1b118151bcf47f8b0f9347552"
+      },
+      {
+        "id": 22,
+        "filename": "22 Ending [TriAngle] (Extended FM).vgz",
+        "gd3": [
+          "Ending [TriAngle] (Extended FM)",
+          "TriAngle エンディングテーマ（拡張FM）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito, PIYONA (AME)",
+          "与猶啓至, 伊藤康夫, PIYONA（AME）",
+          "1993-06-19",
+          "Local driver capture",
+          "END4.AME - By Piyona"
+        ],
+        "sha256": "cb95ab0ffade30bbdb48b13dbce93f8f2ed3a29cf5b0ba181d0057f3525b22f9"
+      },
+      {
+        "id": 23,
+        "filename": "23 BGM 1 [Kikyou's Flower] (Extended FM).vgz",
+        "gd3": [
+          "BGM 1 [Kikyou's Flower] (Extended FM)",
+          "桔梗の花 メインテーマ1（拡張FM）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito, PIYONA (AME)",
+          "与猶啓至, 伊藤康夫, PIYONA（AME）",
+          "1993-06-19",
+          "Local driver capture",
+          "MAIN3_2.AME - By Piyona"
+        ],
+        "sha256": "04626ae14acd1f7a85fd8bf9ef52e46583abfa325ab9a97fb63677fc0d0238b7"
+      },
+      {
+        "id": 24,
+        "filename": "24 BGM 2 [Kikyou's Flower] (Extended FM).vgz",
+        "gd3": [
+          "BGM 2 [Kikyou's Flower] (Extended FM)",
+          "桔梗の花 メインテーマ2（拡張FM）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito, PIYONA (AME)",
+          "与猶啓至, 伊藤康夫, PIYONA（AME）",
+          "1993-06-19",
+          "Local driver capture",
+          "H3.AME - By Piyona"
+        ],
+        "sha256": "3fd0cf062ed346e4cbcd3fe3719451f5a930886c76456cac109f5ba72df931c0"
+      },
+      {
+        "id": 25,
+        "filename": "25 Ending [Kikyou's Flower] (Extended FM).vgz",
+        "gd3": [
+          "Ending [Kikyou's Flower] (Extended FM)",
+          "桔梗の花 エンディングテーマ（拡張FM）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito, PIYONA (AME)",
+          "与猶啓至, 伊藤康夫, PIYONA（AME）",
+          "1993-06-19",
+          "Local driver capture",
+          "END3.AME - By Piyona"
+        ],
+        "sha256": "a179de1469ac3343f30af89d12d61cb317a4e33a915abd6c2fa5516e163d7e71"
+      },
+      {
+        "id": 26,
+        "filename": "26 BGM 1 [Muddy Rescue Operation] (Extended FM).vgz",
+        "gd3": [
+          "BGM 1 [Muddy Rescue Operation] (Extended FM)",
+          "マディ救出大作戦 メインテーマ1（拡張FM）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito, PIYONA (AME)",
+          "与猶啓至, 伊藤康夫, PIYONA（AME）",
+          "1993-06-19",
+          "Local driver capture",
+          "MAIN4_2.AME - By Piyona"
+        ],
+        "sha256": "812aa5d4ca1017f7379d8e3485dd9675609e9293532e10bb02045f6aa2a8016e"
+      },
+      {
+        "id": 27,
+        "filename": "27 BGM 2 [Muddy Rescue Operation] (Extended FM).vgz",
+        "gd3": [
+          "BGM 2 [Muddy Rescue Operation] (Extended FM)",
+          "マディ救出大作戦 メインテーマ2（拡張FM）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito, PIYONA (AME)",
+          "与猶啓至, 伊藤康夫, PIYONA（AME）",
+          "1993-06-19",
+          "Local driver capture",
+          "H1.AME - By Piyona"
+        ],
+        "sha256": "6c53e3cb1f882c7d6f7a0da6211a3d27a5d66e361b285d1eb7560fd68ece7998"
+      },
+      {
+        "id": 28,
+        "filename": "28 Ending [Muddy Rescue Operation] (Extended FM).vgz",
+        "gd3": [
+          "Ending [Muddy Rescue Operation] (Extended FM)",
+          "マディ救出大作戦 エンディングテーマ（拡張FM）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "Keishi Yonao, Yasuo Ito, PIYONA (AME)",
+          "与猶啓至, 伊藤康夫, PIYONA（AME）",
+          "1993-06-19",
+          "Local driver capture",
+          "ENDX.AME - By Piyona"
+        ],
+        "sha256": "5f770e2fcde4ec7df770ddec20071ae27a53d1c837790f1fee7c4cf39fbab7a0"
+      },
+      {
+        "id": 29,
+        "filename": "29 Doorbell (SFX).vgz",
+        "gd3": [
+          "Doorbell (SFX)",
+          "チャイム（ぴんぽん）（効果音）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "",
+          "",
+          "1993-06-19",
+          "Local driver capture",
+          "EFC03.AMD"
+        ],
+        "sha256": "74f9c6126c5aa3e06a02c71c8462a240c60e4a53d97620d0c58ea35706e6d74e"
+      },
+      {
+        "id": 30,
+        "filename": "30 Suspicious Noise (SFX).vgz",
+        "gd3": [
+          "Suspicious Noise (SFX)",
+          "怪しい物音（効果音）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "",
+          "",
+          "1993-06-19",
+          "Local driver capture",
+          "EFC06.AMD"
+        ],
+        "sha256": "c49c91cf31516fd203e5ea7f595af051adb0f57438d5d44cb7ca3baac7cf588e"
+      },
+      {
+        "id": 31,
+        "filename": "31 School Bell (SFX).vgz",
+        "gd3": [
+          "School Bell (SFX)",
+          "学校のチャイム（効果音）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "",
+          "",
+          "1993-06-19",
+          "Local driver capture",
+          "EFC01.AMD"
+        ],
+        "sha256": "20db530c6a9312abaa73b4dbfa0eeaa24d7f4ca9b14b059ea921491ce73bf90d"
+      },
+      {
+        "id": 32,
+        "filename": "32 Dramatic Impact (SFX).vgz",
+        "gd3": [
+          "Dramatic Impact (SFX)",
+          "インパクトのあるシーン（バーン）（効果音）",
+          "If",
+          "イフ",
+          "FM Towns",
+          "FM Towns",
+          "",
+          "",
+          "1993-06-19",
+          "Local driver capture",
+          "EFC09.AMD"
+        ],
+        "sha256": "d802a2db84b8d227455fe40ec0cbcc19d3a9c805c3303d0b90a75b021ada833b"
+      }
+    ]
+  },
+  "If (IBM PC, DOS)": {
+    "folder": "If (IBM PC, DOS)",
+    "screenshot": false,
+    "extras": {
+      "If.m3u": "1cfcf2ba9c3fd0507d5700a379be9519c052507c3c485e988bbb16ad5e72bed4",
+      "If.txt": "efe5fb5f815970fee84fe2913b392ebab4558ead672d1862aa82f20342d4b98f"
+    },
+    "tracks": [
+      {
+        "id": 1,
+        "filename": "01 Main Menu.vgz",
+        "gd3": [
+          "Main Menu",
+          "メインメニュー",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "",
+          "Local driver capture",
+          "MENU.SID"
+        ],
+        "sha256": "13c77e32f4ef970041ddee619d22266a50c39132a26e91c2a76dc6090475303e"
+      },
+      {
+        "id": 2,
+        "filename": "02 Scenario Intro.vgz",
+        "gd3": [
+          "Scenario Intro",
+          "シナリオ紹介",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "",
+          "Local driver capture",
+          "OPEN.SID"
+        ],
+        "sha256": "d8b2d7ab70186458daeee283facaf89b458a0fffe64847e117984e555e9c68b9"
+      },
+      {
+        "id": 3,
+        "filename": "03 BGM 1 [Kazuya's Gloomy Day].vgz",
+        "gd3": [
+          "BGM 1 [Kazuya's Gloomy Day]",
+          "和也君の憂鬱な一日 メインテーマ1",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "",
+          "Local driver capture",
+          "MAIN1_2.SID"
+        ],
+        "sha256": "dd05d2b54d849307f6557afcfd054618ff4225dbaed0fae221204640caaac887"
+      },
+      {
+        "id": 4,
+        "filename": "04 BGM 2 [Kazuya's Gloomy Day].vgz",
+        "gd3": [
+          "BGM 2 [Kazuya's Gloomy Day]",
+          "和也君の憂鬱な一日 メインテーマ2",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "",
+          "Local driver capture",
+          "H4.SID"
+        ],
+        "sha256": "0467226b4f580ef4be45963eb7a26ffeaa8438f13354fdff131b9032402dbbab"
+      },
+      {
+        "id": 5,
+        "filename": "05 Ending [Kazuya's Gloomy Day].vgz",
+        "gd3": [
+          "Ending [Kazuya's Gloomy Day]",
+          "和也君の憂鬱な一日 エンディングテーマ",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "",
+          "Local driver capture",
+          "END1.SID"
+        ],
+        "sha256": "ff1a71458d154be27e5bb336a551bfc1179aa4fbb61e1f78bec05e5357048303"
+      },
+      {
+        "id": 6,
+        "filename": "06 BGM 1 [TriAngle].vgz",
+        "gd3": [
+          "BGM 1 [TriAngle]",
+          "TriAngle メインテーマ1",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "",
+          "Local driver capture",
+          "MAINX_2.SID"
+        ],
+        "sha256": "cc6658975bd2dfae41e5bad071d9d65ea80645baf4a5d5f9115c52ce6d105c04"
+      },
+      {
+        "id": 7,
+        "filename": "07 BGM 2 [TriAngle].vgz",
+        "gd3": [
+          "BGM 2 [TriAngle]",
+          "TriAngle メインテーマ2",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "",
+          "Local driver capture",
+          "HX.SID"
+        ],
+        "sha256": "99532d5a457dd61e95467f880acd98f1072dd3ff71d6190c9d337c3d97ee73f0"
+      },
+      {
+        "id": 8,
+        "filename": "08 Ending [TriAngle].vgz",
+        "gd3": [
+          "Ending [TriAngle]",
+          "TriAngle エンディングテーマ",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "",
+          "Local driver capture",
+          "END4.SID"
+        ],
+        "sha256": "12c660c01e41da7b21c82f73bf2e1db510c4a09e38c83d6b618e440ddd9e6dd1"
+      },
+      {
+        "id": 9,
+        "filename": "09 BGM 1 [Kikyou's Flower].vgz",
+        "gd3": [
+          "BGM 1 [Kikyou's Flower]",
+          "桔梗の花 メインテーマ1",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "",
+          "Local driver capture",
+          "MAIN3_2.SID"
+        ],
+        "sha256": "695040f0884cd8e0a173c66df5d800f4cf96bdadc7e3af5bb00ca6541b8f5ce1"
+      },
+      {
+        "id": 10,
+        "filename": "10 BGM 2 [Kikyou's Flower].vgz",
+        "gd3": [
+          "BGM 2 [Kikyou's Flower]",
+          "桔梗の花 メインテーマ2",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "",
+          "Local driver capture",
+          "H3.SID"
+        ],
+        "sha256": "d1e764001e9ee6de11e00b83c4c2461d7c9eca354eb84e8f497bb369ef01f2ad"
+      },
+      {
+        "id": 11,
+        "filename": "11 Ending [Kikyou's Flower].vgz",
+        "gd3": [
+          "Ending [Kikyou's Flower]",
+          "桔梗の花 エンディングテーマ",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "",
+          "Local driver capture",
+          "END3.SID"
+        ],
+        "sha256": "c0100caf8d61ce4444307e2f7b08b8c0782a352cc785d0ebb9710df387c1bcfa"
+      },
+      {
+        "id": 12,
+        "filename": "12 BGM 1 [Muddy Rescue Operation].vgz",
+        "gd3": [
+          "BGM 1 [Muddy Rescue Operation]",
+          "マディ救出大作戦 メインテーマ1",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "",
+          "Local driver capture",
+          "MAIN4_2.SID"
+        ],
+        "sha256": "9b8460d3704916b1ed2c916b0c9c02e3778faa58db2af73ecfd482bd83f72adb"
+      },
+      {
+        "id": 13,
+        "filename": "13 BGM 2 [Muddy Rescue Operation].vgz",
+        "gd3": [
+          "BGM 2 [Muddy Rescue Operation]",
+          "マディ救出大作戦 メインテーマ2",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "",
+          "Local driver capture",
+          "H1.SID"
+        ],
+        "sha256": "350681d57a6915625ba7551fd09edc935c484d1130ab98a30b287ea728040806"
+      },
+      {
+        "id": 14,
+        "filename": "14 Ending [Muddy Rescue Operation].vgz",
+        "gd3": [
+          "Ending [Muddy Rescue Operation]",
+          "マディ救出大作戦 エンディングテーマ",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "",
+          "Local driver capture",
+          "ENDX.SID"
+        ],
+        "sha256": "5f4b606ed145e7fe5646f9a396f04bb96c29cc0035f170fd8a24b9dbe3d3abf2"
+      },
+      {
+        "id": 15,
+        "filename": "15 Get Any (All 14 Endings - Kazuya).vgz",
+        "gd3": [
+          "Get Any (All 14 Endings - Kazuya)",
+          "get any（和也君の憂鬱な一日・全14エンド達成）",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "",
+          "Local driver capture",
+          "FAN.SID"
+        ],
+        "sha256": "96023c5bd2298d9dcdc202b8996cd6c146d1d06c79e1d4f5a1b4550a52788fab"
+      },
+      {
+        "id": 16,
+        "filename": "16 Doorbell (SFX).vgz",
+        "gd3": [
+          "Doorbell (SFX)",
+          "チャイム（ぴんぽん）（効果音）",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "",
+          "",
+          "",
+          "Local driver capture",
+          "EFC03.SID"
+        ],
+        "sha256": "e5e9f7137873568d09ced77a8084e3a2a7079f4302b824336463cf2394d0d4f6"
+      },
+      {
+        "id": 17,
+        "filename": "17 Suspicious Noise (SFX).vgz",
+        "gd3": [
+          "Suspicious Noise (SFX)",
+          "怪しい物音（効果音）",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "",
+          "",
+          "",
+          "Local driver capture",
+          "EFC06.SID"
+        ],
+        "sha256": "89fbafd484cb97e945634d1b62483fb31099d8086f9c01f4d3cc1a44e9c3df4f"
+      },
+      {
+        "id": 18,
+        "filename": "18 School Bell (SFX).vgz",
+        "gd3": [
+          "School Bell (SFX)",
+          "学校のチャイム（効果音）",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "",
+          "",
+          "",
+          "Local driver capture",
+          "EFC01.SID"
+        ],
+        "sha256": "5ce6fbb669778569ec93a8fef8fe4c5665dd950131a00493f601979cd1d412ab"
+      },
+      {
+        "id": 19,
+        "filename": "19 Dramatic Impact (SFX).vgz",
+        "gd3": [
+          "Dramatic Impact (SFX)",
+          "インパクトのあるシーン（バーン）（効果音）",
+          "If",
+          "イフ",
+          "IBM PC, DOS",
+          "IBM PC, DOS",
+          "",
+          "",
+          "",
+          "Local driver capture",
+          "EFC09.SID"
+        ],
+        "sha256": "e11348a8731745929dfa5b9ed2c26e4dbd400dbb9b79ca6e19073094e0696cd4"
+      }
+    ]
+  },
+  "If (NEC PC-9801)": {
+    "folder": "If (NEC PC-9801)",
+    "screenshot": true,
+    "extras": {
+      "If.m3u": "5d0af337a7bbcdd50942db6e2b698aef3ba12518389845f5a8ea692aa9119c58",
+      "If.png": "7e928273f56b610fddaf2a0e122fe4d59810673ad9ec9a95383ddaa6524c4cfd",
+      "If.txt": "b5bb748dfe4af78807d707db382629ae1de353d40011243e5cb7ddeaaed10e8c"
+    },
+    "tracks": [
+      {
+        "id": 1,
+        "filename": "01 Main Menu.vgz",
+        "gd3": [
+          "Main Menu",
+          "メインメニュー",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "BoxCubed",
+          "MENU.AMD"
+        ],
+        "sha256": "e135becea4367aaeb513a07dd8826d813d3a497cf2d7262ce24fc7481f9dc91e"
+      },
+      {
+        "id": 2,
+        "filename": "02 Scenario Intro.vgz",
+        "gd3": [
+          "Scenario Intro",
+          "シナリオ紹介",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "BoxCubed",
+          "OPEN.AMD"
+        ],
+        "sha256": "fabab5bdf429550678a1bcdbe53b2f021511de915766245d69fe6a1f24a971f5"
+      },
+      {
+        "id": 3,
+        "filename": "03 BGM 1 [Kazuya's Gloomy Day].vgz",
+        "gd3": [
+          "BGM 1 [Kazuya's Gloomy Day]",
+          "和也君の憂鬱な一日 メインテーマ1",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "BoxCubed",
+          "MAIN1_2.AMD"
+        ],
+        "sha256": "99746bbd8c923a1ac08124fd6d4fadbf24554fb85ff76feb9a1c1506fad998b2"
+      },
+      {
+        "id": 4,
+        "filename": "04 BGM 2 [Kazuya's Gloomy Day].vgz",
+        "gd3": [
+          "BGM 2 [Kazuya's Gloomy Day]",
+          "和也君の憂鬱な一日 メインテーマ2",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "BoxCubed",
+          "H4.AMD"
+        ],
+        "sha256": "d72e1008486a9198ddd37e19b592583c0e1632de6572251b893a576af31a1808"
+      },
+      {
+        "id": 5,
+        "filename": "05 Ending [Kazuya's Gloomy Day].vgz",
+        "gd3": [
+          "Ending [Kazuya's Gloomy Day]",
+          "和也君の憂鬱な一日 エンディングテーマ",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "BoxCubed",
+          "END1.AMD"
+        ],
+        "sha256": "c28b72094240f1c7d5243eef8e640d5348f4859e2aa59f7c0cd5c30ba5c8d31a"
+      },
+      {
+        "id": 6,
+        "filename": "06 BGM 1 [TriAngle].vgz",
+        "gd3": [
+          "BGM 1 [TriAngle]",
+          "TriAngle メインテーマ1",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "BoxCubed",
+          "MAINX_2.AMD"
+        ],
+        "sha256": "6f1f60174d55804b2376838a5c1013f3d3590a34978e8e21e8fa6cd5312f9ee7"
+      },
+      {
+        "id": 7,
+        "filename": "07 BGM 2 [TriAngle].vgz",
+        "gd3": [
+          "BGM 2 [TriAngle]",
+          "TriAngle メインテーマ2",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "BoxCubed",
+          "HX.AMD"
+        ],
+        "sha256": "738d75cd27dffbcb1fc6209c4a934b5856efdb87c673ba4f595cf3b2f854d36e"
+      },
+      {
+        "id": 8,
+        "filename": "08 Ending [TriAngle].vgz",
+        "gd3": [
+          "Ending [TriAngle]",
+          "TriAngle エンディングテーマ",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "BoxCubed",
+          "END4.AMD"
+        ],
+        "sha256": "ac3e18548b0560e178521b81107b20983a9bd847152c7f3b05c401cf20af0d6f"
+      },
+      {
+        "id": 9,
+        "filename": "09 BGM 1 [Kikyou's Flower].vgz",
+        "gd3": [
+          "BGM 1 [Kikyou's Flower]",
+          "桔梗の花 メインテーマ1",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "BoxCubed",
+          "MAIN3_2.AMD"
+        ],
+        "sha256": "b566fa766cae76ec92ce66a9f0682539134a0530683e756f519988f6e7ce48d1"
+      },
+      {
+        "id": 10,
+        "filename": "10 BGM 2 [Kikyou's Flower].vgz",
+        "gd3": [
+          "BGM 2 [Kikyou's Flower]",
+          "桔梗の花 メインテーマ2",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "Local driver capture",
+          "H3.AMD - complete cycle"
+        ],
+        "sha256": "a5bff558c3366fd287744d6804f9e41c597b09ad8b3197f3c3bd364232cea790"
+      },
+      {
+        "id": 11,
+        "filename": "11 Ending [Kikyou's Flower].vgz",
+        "gd3": [
+          "Ending [Kikyou's Flower]",
+          "桔梗の花 エンディングテーマ",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "BoxCubed",
+          "END3.AMD"
+        ],
+        "sha256": "ce8219c81cb7ded2f63f56c8808008413412391226c49b359b284a12f41e9723"
+      },
+      {
+        "id": 12,
+        "filename": "12 BGM 1 [Muddy Rescue Operation].vgz",
+        "gd3": [
+          "BGM 1 [Muddy Rescue Operation]",
+          "マディ救出大作戦 メインテーマ1",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "BoxCubed",
+          "MAIN4_2.AMD"
+        ],
+        "sha256": "4b0dba55ee1716ed67890a8e867d32cf979739da9fcfcc0f03bf23c66c6cd13b"
+      },
+      {
+        "id": 13,
+        "filename": "13 BGM 2 [Muddy Rescue Operation].vgz",
+        "gd3": [
+          "BGM 2 [Muddy Rescue Operation]",
+          "マディ救出大作戦 メインテーマ2",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "BoxCubed",
+          "H1.AMD"
+        ],
+        "sha256": "8ad926450b0f641cf49f8c3e0a4b4fe6000188595228dc628d862cab7c7bc9da"
+      },
+      {
+        "id": 14,
+        "filename": "14 Ending [Muddy Rescue Operation].vgz",
+        "gd3": [
+          "Ending [Muddy Rescue Operation]",
+          "マディ救出大作戦 エンディングテーマ",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "BoxCubed",
+          "ENDX.AMD"
+        ],
+        "sha256": "8019530b72891d10225f6c773506e72ee9e5826b79868aa66b9dbc093af351ed"
+      },
+      {
+        "id": 15,
+        "filename": "15 Get Any (All 14 Endings - Kazuya).vgz",
+        "gd3": [
+          "Get Any (All 14 Endings - Kazuya)",
+          "get any（和也君の憂鬱な一日・全14エンド達成）",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "Local driver capture",
+          "FAN.AMD"
+        ],
+        "sha256": "869780957221a3fda6e01e27b6294fb73e6b68f8af2e3b8522a7345c25b1d4ad"
+      },
+      {
+        "id": 16,
+        "filename": "16 PC-98 Demo Theme (BGM 5).vgz",
+        "gd3": [
+          "PC-98 Demo Theme (BGM 5)",
+          "PC-98体験版 内蔵曲（BGM 5）",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "Local driver capture",
+          "IFDEMO98 MAIN.EXE + 0xCCE6 (unpacked image)"
+        ],
+        "sha256": "75494ad8d8c2bf3cdfe05f2a0745b3fcb71d6e04965ca28528b8e46286729e67"
+      },
+      {
+        "id": 17,
+        "filename": "17 Active Software Logo (PC-98 Demo).vgz",
+        "gd3": [
+          "Active Software Logo (PC-98 Demo)",
+          "アクティブ ロゴ（PC-98体験版）",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "Keishi Yonao, Yasuo Ito",
+          "与猶啓至, 伊藤康夫",
+          "1993-04-29",
+          "Local driver capture",
+          "IFDEMO98 MAIN.EXE + 0xD0C0"
+        ],
+        "sha256": "9ef13563e313acc880a915c0d85da4df00a333c3f891b13618983417c028145f"
+      },
+      {
+        "id": 18,
+        "filename": "18 Doorbell (SFX).vgz",
+        "gd3": [
+          "Doorbell (SFX)",
+          "チャイム（ぴんぽん）（効果音）",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "",
+          "",
+          "1993-04-29",
+          "Local driver capture",
+          "EFC03.AMD"
+        ],
+        "sha256": "8edc03cdba621f6cd73053aa33d5e4acb50dd57bbfe8cfebfeb4d326712fd7c0"
+      },
+      {
+        "id": 19,
+        "filename": "19 Suspicious Noise (SFX).vgz",
+        "gd3": [
+          "Suspicious Noise (SFX)",
+          "怪しい物音（効果音）",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "",
+          "",
+          "1993-04-29",
+          "Local driver capture",
+          "EFC06.AMD"
+        ],
+        "sha256": "b7359dcdbd1d448843853c368438edacb02bae627c5ef1b1729a652a442f968b"
+      },
+      {
+        "id": 20,
+        "filename": "20 School Bell (SFX).vgz",
+        "gd3": [
+          "School Bell (SFX)",
+          "学校のチャイム（効果音）",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "",
+          "",
+          "1993-04-29",
+          "Local driver capture",
+          "EFC01.AMD"
+        ],
+        "sha256": "39e0ecf007cb5ee14c8927348620c152e9246c3625b0c3e2fe0f13222f747bc0"
+      },
+      {
+        "id": 21,
+        "filename": "21 Dramatic Impact (SFX).vgz",
+        "gd3": [
+          "Dramatic Impact (SFX)",
+          "インパクトのあるシーン（バーン）（効果音）",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "",
+          "",
+          "1993-04-29",
+          "Local driver capture",
+          "EFC09.AMD"
+        ],
+        "sha256": "b9ef4af30078b589334ae4165fc824b9681e07fe4f5fd61e4024826195ac60b4"
+      },
+      {
+        "id": 22,
+        "filename": "22 Chime (PC-98 Demo SFX).vgz",
+        "gd3": [
+          "Chime (PC-98 Demo SFX)",
+          "ピロローン（PC-98体験版・効果音）",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "",
+          "",
+          "1993-04-29",
+          "Local driver capture",
+          "IFDEMO98 MAIN.EXE + 0x127AA"
+        ],
+        "sha256": "105a56829c5220d35465e7443ee0e32f6046748037420d86c2cabba6ce3d4b07"
+      },
+      {
+        "id": 23,
+        "filename": "23 Thud (PC-98 Demo SFX).vgz",
+        "gd3": [
+          "Thud (PC-98 Demo SFX)",
+          "ドカバキ アラタメ ドン（PC-98体験版・効果音）",
+          "If",
+          "イフ",
+          "NEC PC-9801",
+          "NEC PC-9801",
+          "",
+          "",
+          "1993-04-29",
+          "Local driver capture",
+          "IFDEMO98 MAIN.EXE + 0x128DF"
+        ],
+        "sha256": "11c773e6a80bae65e9fdce07ad908b4b6c141ec5ee1a277e7fefb5e71fa1076d"
+      }
+    ]
+  },
+  "If (OPLL Arrangements)": {
+    "folder": "If (OPLL Arrangements)",
+    "screenshot": false,
+    "extras": {
+      "If.m3u": "6bc9f10cc04a2068b7d78b5bb96ae88adfbe6b90c5ed33e8f7d7df909734629d",
+      "If.txt": "f2d0e97269d62b872ae43a7cd84f7fe6933726faf89c3adef0b7ffc6dfd51759"
+    },
+    "tracks": [
+      {
+        "id": 1,
+        "filename": "01 Ending [TriAngle].vgz",
+        "gd3": [
+          "Ending [TriAngle]",
+          "TriAngle エンディングテーマ",
+          "If",
+          "イフ",
+          "OPLL Arrangements",
+          "OPLL Arrangements",
+          "Keishi Yonao, Yasuo Ito, PIYONA, Denjhang",
+          "与猶啓至, 伊藤康夫, PIYONA, Denjhang",
+          "",
+          "Furnace (chiptune tracker)",
+          "IF14_opll-3.vgm"
+        ],
+        "sha256": "0b54c1d2b7b92bb231944eb991634e5605b285873515a8d0c3766ce0130cab30"
+      },
+      {
+        "id": 2,
+        "filename": "02 BGM 2 [Kikyou's Flower].vgz",
+        "gd3": [
+          "BGM 2 [Kikyou's Flower]",
+          "桔梗の花 メインテーマ2",
+          "If",
+          "イフ",
+          "OPLL Arrangements",
+          "OPLL Arrangements",
+          "Keishi Yonao, Yasuo Ito, PIYONA, Denjhang",
+          "与猶啓至, 伊藤康夫, PIYONA, Denjhang",
+          "",
+          "Furnace (chiptune tracker)",
+          "if_05-opll-7.vgm"
+        ],
+        "sha256": "21df4b85bf45d813363740f1ab54ab5ed2edbde2cfe84ea3245d8a4464846308"
+      },
+      {
+        "id": 3,
+        "filename": "03 Ending [Kikyou's Flower].vgz",
+        "gd3": [
+          "Ending [Kikyou's Flower]",
+          "桔梗の花 エンディングテーマ",
+          "If",
+          "イフ",
+          "OPLL Arrangements",
+          "OPLL Arrangements",
+          "Keishi Yonao, Yasuo Ito, PIYONA, Denjhang",
+          "与猶啓至, 伊藤康夫, PIYONA, Denjhang",
+          "",
+          "Furnace (chiptune tracker)",
+          "IF03_opll-8.vgm"
+        ],
+        "sha256": "a91344493353b957be05dfe3299d9e4d033f30575fb6d4864214345e3178b340"
+      },
+      {
+        "id": 4,
+        "filename": "04 Muddy Valley.vgz",
+        "gd3": [
+          "Muddy Valley",
+          "マディ救出大作戦 エンディングテーマ",
+          "If",
+          "イフ",
+          "OPLL Arrangements",
+          "OPLL Arrangements",
+          "Keishi Yonao, Yasuo Ito, Denjhang",
+          "与猶啓至, 伊藤康夫, Denjhang",
+          "",
+          "Furnace (chiptune tracker)",
+          "IF06_opll-10.vgm"
+        ],
+        "sha256": "d743ee7f0d400c57867020a3b6aeb731cf7e1795c9abfcb70652cf2018109344"
+      }
+    ]
+  },
+  "If (Sharp X68000, MDX)": {
+    "folder": "If (Sharp X68000, MDX)",
+    "screenshot": false,
+    "extras": {
+      "If.m3u": "c28973552276c19fd5a637e48bf27448deae3242922b690080e55e6c40f15ba3",
+      "If.txt": "e72879fb1604309d9755723bfebbaa2325c03591bca4597cb7e0eef4cdb816ac"
+    },
+    "tracks": [
+      {
+        "id": 1,
+        "filename": "01 Main Menu.vgz",
+        "gd3": [
+          "Main Menu",
+          "メインメニュー",
+          "If",
+          "イフ",
+          "Sharp X68000, MDX",
+          "Sharp X68000, MDX",
+          "Keishi Yonao, Yasuo Ito, PIYONA (arrangement)",
+          "与猶啓至, 伊藤康夫, PIYONA（編曲）",
+          "",
+          "MDX conversion",
+          "IF02_.MDX"
+        ],
+        "sha256": "cde689616f1c224051646237c806bdf35d02e4fd453f604179bc856e02d79468"
+      },
+      {
+        "id": 2,
+        "filename": "02 Scenario Intro.vgz",
+        "gd3": [
+          "Scenario Intro",
+          "シナリオ紹介",
+          "If",
+          "イフ",
+          "Sharp X68000, MDX",
+          "Sharp X68000, MDX",
+          "Keishi Yonao, Yasuo Ito, PIYONA (arrangement)",
+          "与猶啓至, 伊藤康夫, PIYONA（編曲）",
+          "",
+          "MDX conversion",
+          "IF01_.MDX"
+        ],
+        "sha256": "cb4ff822acbb685b402b48b99abcef409ddbc0d70d9948393e1a38c641dad82e"
+      },
+      {
+        "id": 3,
+        "filename": "03 BGM 1 [Kazuya's Gloomy Day].vgz",
+        "gd3": [
+          "BGM 1 [Kazuya's Gloomy Day]",
+          "和也君の憂鬱な一日 メインテーマ1",
+          "If",
+          "イフ",
+          "Sharp X68000, MDX",
+          "Sharp X68000, MDX",
+          "Keishi Yonao, Yasuo Ito, PIYONA (arrangement)",
+          "与猶啓至, 伊藤康夫, PIYONA（編曲）",
+          "",
+          "MDX conversion",
+          "IF09_.MDX"
+        ],
+        "sha256": "e502a09caf57f7da7d49f6bb369778fda39dbeddcb9c0d43bf8f47c0153d280b"
+      },
+      {
+        "id": 4,
+        "filename": "04 BGM 2 [Kazuya's Gloomy Day].vgz",
+        "gd3": [
+          "BGM 2 [Kazuya's Gloomy Day]",
+          "和也君の憂鬱な一日 メインテーマ2",
+          "If",
+          "イフ",
+          "Sharp X68000, MDX",
+          "Sharp X68000, MDX",
+          "Keishi Yonao, Yasuo Ito, PIYONA (arrangement)",
+          "与猶啓至, 伊藤康夫, PIYONA（編曲）",
+          "",
+          "MDX conversion",
+          "IF11_.MDX"
+        ],
+        "sha256": "d86035e6b254fa66895e872f7b7f1f5976bb6bf75a8d2d8eb6ead4fd047a8aea"
+      },
+      {
+        "id": 5,
+        "filename": "05 Ending [Kazuya's Gloomy Day].vgz",
+        "gd3": [
+          "Ending [Kazuya's Gloomy Day]",
+          "和也君の憂鬱な一日 エンディングテーマ",
+          "If",
+          "イフ",
+          "Sharp X68000, MDX",
+          "Sharp X68000, MDX",
+          "Keishi Yonao, Yasuo Ito, PIYONA (arrangement)",
+          "与猶啓至, 伊藤康夫, PIYONA（編曲）",
+          "",
+          "MDX conversion",
+          "IF04_.MDX"
+        ],
+        "sha256": "82f51d9357fc8269e598b039137384d21c483aba6a996df70aaafcdf7e5ae470"
+      },
+      {
+        "id": 6,
+        "filename": "06 BGM 1 [TriAngle].vgz",
+        "gd3": [
+          "BGM 1 [TriAngle]",
+          "TriAngle メインテーマ1",
+          "If",
+          "イフ",
+          "Sharp X68000, MDX",
+          "Sharp X68000, MDX",
+          "Keishi Yonao, Yasuo Ito, PIYONA (arrangement)",
+          "与猶啓至, 伊藤康夫, PIYONA（編曲）",
+          "",
+          "MDX conversion",
+          "IF13_.MDX"
+        ],
+        "sha256": "5384764c43ea689d1b1aaf1faa0725c2b12d530eb455d0cbe16c2a1463471bc1"
+      },
+      {
+        "id": 7,
+        "filename": "07 BGM 2 [TriAngle].vgz",
+        "gd3": [
+          "BGM 2 [TriAngle]",
+          "TriAngle メインテーマ2",
+          "If",
+          "イフ",
+          "Sharp X68000, MDX",
+          "Sharp X68000, MDX",
+          "Keishi Yonao, Yasuo Ito, PIYONA (arrangement)",
+          "与猶啓至, 伊藤康夫, PIYONA（編曲）",
+          "",
+          "MDX conversion",
+          "IF08_.MDX"
+        ],
+        "sha256": "503f92bb23d3c7bd1c7ac46f636c461ef086276bfbe04d9bc18813eadae0464a"
+      },
+      {
+        "id": 8,
+        "filename": "08 Ending [TriAngle].vgz",
+        "gd3": [
+          "Ending [TriAngle]",
+          "TriAngle エンディングテーマ",
+          "If",
+          "イフ",
+          "Sharp X68000, MDX",
+          "Sharp X68000, MDX",
+          "Keishi Yonao, Yasuo Ito, PIYONA (arrangement)",
+          "与猶啓至, 伊藤康夫, PIYONA（編曲）",
+          "",
+          "MDX conversion",
+          "IF14_.MDX"
+        ],
+        "sha256": "bc7f20b86c71ff5e64dd1f060a13d917b85d7c83812aaa219659ff85a40c0cf9"
+      },
+      {
+        "id": 9,
+        "filename": "09 BGM 1 [Kikyou's Flower].vgz",
+        "gd3": [
+          "BGM 1 [Kikyou's Flower]",
+          "桔梗の花 メインテーマ1",
+          "If",
+          "イフ",
+          "Sharp X68000, MDX",
+          "Sharp X68000, MDX",
+          "Keishi Yonao, Yasuo Ito, PIYONA (arrangement)",
+          "与猶啓至, 伊藤康夫, PIYONA（編曲）",
+          "",
+          "MDX conversion",
+          "IF10_.MDX"
+        ],
+        "sha256": "2c0830131a12fbc7344119dfbf7040e23687b34ecf4f75b71c66201cdeda42c7"
+      },
+      {
+        "id": 10,
+        "filename": "10 BGM 2 [Kikyou's Flower].vgz",
+        "gd3": [
+          "BGM 2 [Kikyou's Flower]",
+          "桔梗の花 メインテーマ2",
+          "If",
+          "イフ",
+          "Sharp X68000, MDX",
+          "Sharp X68000, MDX",
+          "Keishi Yonao, Yasuo Ito, PIYONA (arrangement)",
+          "与猶啓至, 伊藤康夫, PIYONA（編曲）",
+          "",
+          "MDX conversion",
+          "IF05_.MDX"
+        ],
+        "sha256": "e4d1f2d8dade58208c77ff23c1995f40afa928779f58a92f5a71d2caa63b2b35"
+      },
+      {
+        "id": 11,
+        "filename": "11 Ending [Kikyou's Flower].vgz",
+        "gd3": [
+          "Ending [Kikyou's Flower]",
+          "桔梗の花 エンディングテーマ",
+          "If",
+          "イフ",
+          "Sharp X68000, MDX",
+          "Sharp X68000, MDX",
+          "Keishi Yonao, Yasuo Ito, PIYONA (arrangement)",
+          "与猶啓至, 伊藤康夫, PIYONA（編曲）",
+          "",
+          "MDX conversion",
+          "IF03_.MDX"
+        ],
+        "sha256": "6b09184c09a91d663650d00356fb4d15a8a6ec29b4c192bec149d5b105e653c9"
+      },
+      {
+        "id": 12,
+        "filename": "12 BGM 1 [Muddy Rescue Operation].vgz",
+        "gd3": [
+          "BGM 1 [Muddy Rescue Operation]",
+          "マディ救出大作戦 メインテーマ1",
+          "If",
+          "イフ",
+          "Sharp X68000, MDX",
+          "Sharp X68000, MDX",
+          "Keishi Yonao, Yasuo Ito, PIYONA (arrangement)",
+          "与猶啓至, 伊藤康夫, PIYONA（編曲）",
+          "",
+          "MDX conversion",
+          "IF07_.MDX"
+        ],
+        "sha256": "25d2c5768ed940f87bdc1ce3796f1a757ba0997636474f31136b7a43ac0b52db"
+      },
+      {
+        "id": 13,
+        "filename": "13 BGM 2 [Muddy Rescue Operation].vgz",
+        "gd3": [
+          "BGM 2 [Muddy Rescue Operation]",
+          "マディ救出大作戦 メインテーマ2",
+          "If",
+          "イフ",
+          "Sharp X68000, MDX",
+          "Sharp X68000, MDX",
+          "Keishi Yonao, Yasuo Ito, PIYONA (arrangement)",
+          "与猶啓至, 伊藤康夫, PIYONA（編曲）",
+          "",
+          "MDX conversion",
+          "IF12_.MDX"
+        ],
+        "sha256": "2f945aecaa1e6fe3b048c79311823e157b8edbcc63876e35d2fe7975c2792a3a"
+      },
+      {
+        "id": 14,
+        "filename": "14 Ending [Muddy Rescue Operation].vgz",
+        "gd3": [
+          "Ending [Muddy Rescue Operation]",
+          "マディ救出大作戦 エンディングテーマ",
+          "If",
+          "イフ",
+          "Sharp X68000, MDX",
+          "Sharp X68000, MDX",
+          "Keishi Yonao, Yasuo Ito, PIYONA (arrangement)",
+          "与猶啓至, 伊藤康夫, PIYONA（編曲）",
+          "",
+          "MDX conversion",
+          "IF06_.MDX"
+        ],
+        "sha256": "3a42c39b21d5ada569956231d79a3df5f7d8cad56ade68b5d86d07ca9d20873c"
+      }
+    ]
+  },
+  "Nuts (MSX2)": {
+    "folder": "Nuts (MSX2)",
+    "screenshot": true,
+    "extras": {
+      "Nuts.m3u": "232a91fb377617723342b521fc0c3c6b1eb18ec2b98945d4d770205d05e96fe9",
+      "Nuts.png": "68cde9a8af1a5f55c5ded06d71a1fd63524be3b04964520a92c73d9b90a180c4",
+      "Nuts.txt": "f81931f53dfbd7a2859912bcba03605e121a19756b0886ac4e5b75bd6ade561e"
+    },
+    "tracks": [
+      {
+        "id": 1,
+        "filename": "01 Nuts for Ever... (Demo).vgz",
+        "gd3": [
+          "Nuts for Ever... (Demo)",
+          "",
+          "Nuts",
+          "",
+          "MSX2",
+          "",
+          "KAI",
+          "",
+          "1997",
+          "denjhang",
+          "DEMO.MBM. Original KAI '97. Used by the attract demo."
+        ],
+        "sha256": "39cd2cd9eec7ad33b7d7db2e0b907e6b496b7b7ecebb1d89e85f889ebc08227e"
+      },
+      {
+        "id": 2,
+        "filename": "02 Drumkit 4 (Stage 1).vgz",
+        "gd3": [
+          "Drumkit 4 (Stage 1)",
+          "",
+          "Nuts",
+          "",
+          "MSX2",
+          "",
+          "Stanacs",
+          "",
+          "1997",
+          "denjhang",
+          "BGM0.MBM. Module header attribution."
+        ],
+        "sha256": "0d8cd7fdd17fee565f650da68f04f88af05ac1ffb58317e73159891b3facdaed"
+      },
+      {
+        "id": 3,
+        "filename": "03 Wild Cards (Stage 2).vgz",
+        "gd3": [
+          "Wild Cards (Stage 2)",
+          "",
+          "Nuts",
+          "",
+          "MSX2",
+          "",
+          "F. Oort (TwinS)",
+          "",
+          "1997",
+          "denjhang",
+          "BGM2.MBM. F. Oort of TwinS."
+        ],
+        "sha256": "4be4713b260aab49a5a01c728d71e2c5d6b2799d20672b991e62a981f99455d0"
+      },
+      {
+        "id": 4,
+        "filename": "04 The Step to Inmortality No. 1 (Stages 3 and 4).vgz",
+        "gd3": [
+          "The Step to Inmortality No. 1 (Stages 3 and 4)",
+          "",
+          "Nuts",
+          "",
+          "MSX2",
+          "",
+          "KAI (arranger)",
+          "",
+          "1997",
+          "denjhang",
+          "BGM3.MBM. Spelling as stored. Original composer uncredited."
+        ],
+        "sha256": "dbca23dff40158c10a4b3c4132d341a386bd5a5f4df2256f5a980900030d8fd0"
+      }
+    ]
+  },
+  "Paperboy (Game Gear)": {
+    "folder": "Paperboy (Game Gear)",
+    "screenshot": false,
+    "extras": {
+      "Paperboy.m3u": "d0a09b419d905c7ca1546da7d74f0bdb68e18af78a877974a3d71a32746fb2b7",
+      "Paperboy.txt": "56ba51f38fed4b9d39dbb5615718b0bd4aae543ee06787b4d0eb101a89892aaf"
+    },
+    "tracks": [
+      {
+        "id": 1,
+        "filename": "01 Main Theme.vgz",
+        "gd3": [
+          "Main Theme",
+          "メインテーマ",
+          "Paperboy",
+          "ペーパーボーイ",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Hal Canon (arcade), John Hancock (arrangement)",
+          "Hal Canon, John Hancock",
+          "1990",
+          "",
+          "Paperboy (U)-01_frame_trimmed_optimized.vgm"
+        ],
+        "sha256": "ef74af7bef0c0e00b78fca28b49f269b819d10b30de48ec13f2e93114f7dd52b"
+      },
+      {
+        "id": 2,
+        "filename": "02 Bonus Stage.vgz",
+        "gd3": [
+          "Bonus Stage",
+          "ボーナスステージ",
+          "Paperboy",
+          "ペーパーボーイ",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Hal Canon (arcade), John Hancock (arrangement)",
+          "Hal Canon, John Hancock",
+          "1990",
+          "",
+          "Paperboy (U)-02_frame_trimmed_optimized.vgm"
+        ],
+        "sha256": "3b62c20858e4b2f30b1d23dab5f812c274930b3ceaf32ff63b7ca39302b1af86"
+      }
+    ]
+  },
+  "Pleasure Hearts (MSX2)": {
+    "folder": "Pleasure Hearts (MSX2)",
+    "screenshot": true,
+    "extras": {
+      "Pleasure Hearts.m3u": "d1be58e940a3d5905382c4bf0c810ce6237ba2ee0c1ec54efbe72c359f5f4117",
+      "Pleasure Hearts.png": "b75136a052fecd501df1c6cd28b6fccc031ac4396ea234719fc665555b4e2d65",
+      "Pleasure Hearts.txt": "86760fcbf057369f157d2404740896ce52a6d7a0878ad4f1ec5aa51053b91323"
+    },
+    "tracks": [
+      {
+        "id": 1,
+        "filename": "01 M-KAI Operation #3 (Logo).vgz",
+        "gd3": [
+          "M-KAI Operation #3 (Logo)",
+          "Ｍ改ロゴ",
+          "Pleasure Hearts",
+          "プレジャーハーツ",
+          "MSX2",
+          "",
+          "M-KAI",
+          "Ｍ改",
+          "1999",
+          "denjhang",
+          "Rev. 9B21, request 0x06. Album title matched by game usage."
+        ],
+        "sha256": "f33f770e471340328b59fbb0366dbbee8f4c1d864f5d90e6c8bee059bbc201d0"
+      },
+      {
+        "id": 2,
+        "filename": "02 Title Fanfare.vgz",
+        "gd3": [
+          "Title Fanfare",
+          "タイトル",
+          "Pleasure Hearts",
+          "プレジャーハーツ",
+          "MSX2",
+          "",
+          "M-KAI, JyaRa",
+          "Ｍ改、ジャラキーマ",
+          "1999",
+          "denjhang",
+          "Rev. 9B21, request 0x05. Game-wide music credits. Descriptive cue name."
+        ],
+        "sha256": "5a592f29c17ef662489ab16034a9ef2e25d894dbeaef176dc52a61a89277a906"
+      },
+      {
+        "id": 3,
+        "filename": "03 Pana (Menu).vgz",
+        "gd3": [
+          "Pana (Menu)",
+          "Pana（メニュー）",
+          "Pleasure Hearts",
+          "プレジャーハーツ",
+          "MSX2",
+          "",
+          "M-KAI, JyaRa",
+          "Ｍ改、ジャラキーマ",
+          "1999",
+          "denjhang",
+          "Rev. 9B21, request 0x08. Album title matched by game usage."
+        ],
+        "sha256": "eb7d183ff48e9b22b9227d6d161e4496f767acdbd2f00002902090e646d76cd2"
+      },
+      {
+        "id": 4,
+        "filename": "04 Start Confirmation.vgz",
+        "gd3": [
+          "Start Confirmation",
+          "スタート",
+          "Pleasure Hearts",
+          "プレジャーハーツ",
+          "MSX2",
+          "",
+          "M-KAI, JyaRa",
+          "Ｍ改、ジャラキーマ",
+          "1999",
+          "denjhang",
+          "Rev. 9B21, request 0x04. Game-wide music credits. Descriptive cue name."
+        ],
+        "sha256": "a764018a5a46ce90ce53f2e32bfeea1708c63f3a50526147c85214805742482c"
+      },
+      {
+        "id": 5,
+        "filename": "05 Snipe the Core (Boss).vgz",
+        "gd3": [
+          "Snipe the Core (Boss)",
+          "Snipe the core（ボス）",
+          "Pleasure Hearts",
+          "プレジャーハーツ",
+          "MSX2",
+          "",
+          "JyaRa",
+          "ジャラキーマ",
+          "1999",
+          "denjhang",
+          "Rev. 9B21, request 0x07. Album title matched by game usage."
+        ],
+        "sha256": "344a725e589187af02634c56ea98b809b4a556c1c46dc138ac99561c0e23a86e"
+      },
+      {
+        "id": 6,
+        "filename": "06 Revenge Shot (Stages 1 and 5).vgz",
+        "gd3": [
+          "Revenge Shot (Stages 1 and 5)",
+          "Revenge Shot（ステージ１・５）",
+          "Pleasure Hearts",
+          "プレジャーハーツ",
+          "MSX2",
+          "",
+          "JyaRa",
+          "ジャラキーマ",
+          "1999",
+          "denjhang",
+          "Rev. 9B21, request 0x0A. Album title matched by game usage."
+        ],
+        "sha256": "6ae063c8d23142884148ad00528916bee5f6b135f1865c0d81398b8b5d40ba77"
+      },
+      {
+        "id": 7,
+        "filename": "07 Blind Mind (Stages 2 and 4).vgz",
+        "gd3": [
+          "Blind Mind (Stages 2 and 4)",
+          "Blind Mind（ステージ２・４）",
+          "Pleasure Hearts",
+          "プレジャーハーツ",
+          "MSX2",
+          "",
+          "JyaRa",
+          "ジャラキーマ",
+          "1999",
+          "denjhang",
+          "Rev. 9B21, request 0x09. Album title matched by game usage."
+        ],
+        "sha256": "ae1c6c22a03ca29ba01a5a4671a1b86a1d5b83d9f75b52f4b63a9bb1b1659345"
+      },
+      {
+        "id": 8,
+        "filename": "08 Deep Crack (Stage 3).vgz",
+        "gd3": [
+          "Deep Crack (Stage 3)",
+          "Deep Crack（ステージ３）",
+          "Pleasure Hearts",
+          "プレジャーハーツ",
+          "MSX2",
+          "",
+          "JyaRa",
+          "ジャラキーマ",
+          "1999",
+          "denjhang",
+          "Rev. 9B21, request 0x0D. Album title matched by game usage."
+        ],
+        "sha256": "2f548eb163a967f178ca68b66c0068a9f81d3c4feeab86dff7002d10f443a674"
+      },
+      {
+        "id": 9,
+        "filename": "09 No Mark (Later Stage Sequence).vgz",
+        "gd3": [
+          "No Mark (Later Stage Sequence)",
+          "No Mark（ステージ後半）",
+          "Pleasure Hearts",
+          "プレジャーハーツ",
+          "MSX2",
+          "",
+          "M-KAI",
+          "Ｍ改",
+          "1999",
+          "denjhang",
+          "Rev. 9B21, request 0x0C. Album title matched by game usage."
+        ],
+        "sha256": "543ee79f2bc109ff22b9dc04ea722c709f334b932b67d41faaabf0c468e3fc9a"
+      },
+      {
+        "id": 10,
+        "filename": "10 Late-Stage Transition.vgz",
+        "gd3": [
+          "Late-Stage Transition",
+          "後半ステージの転換",
+          "Pleasure Hearts",
+          "プレジャーハーツ",
+          "MSX2",
+          "",
+          "M-KAI, JyaRa",
+          "Ｍ改、ジャラキーマ",
+          "1999",
+          "denjhang",
+          "Rev. 9B21, request 0x0B. Game-wide music credits. Descriptive cue name."
+        ],
+        "sha256": "c6cc01ec89d02463e37384d74755bc9e59bac55f811d4fd6dfd9e980b27209ba"
+      },
+      {
+        "id": 11,
+        "filename": "11 Extra Life.vgz",
+        "gd3": [
+          "Extra Life",
+          "エクステンド",
+          "Pleasure Hearts",
+          "プレジャーハーツ",
+          "MSX2",
+          "",
+          "M-KAI, JyaRa",
+          "Ｍ改、ジャラキーマ",
+          "1999",
+          "denjhang",
+          "Rev. 9B21, request 0x02. Game-wide music credits. Descriptive cue name."
+        ],
+        "sha256": "8196aa6d0edc022e75a2bb2b0ed371556da8e0ec1d64ddf6908ff2232f522629"
+      },
+      {
+        "id": 12,
+        "filename": "12 Pause.vgz",
+        "gd3": [
+          "Pause",
+          "ポーズ",
+          "Pleasure Hearts",
+          "プレジャーハーツ",
+          "MSX2",
+          "",
+          "M-KAI, JyaRa",
+          "Ｍ改、ジャラキーマ",
+          "1999",
+          "denjhang",
+          "Rev. 9B21, request 0x03. Game-wide music credits. Descriptive cue name."
+        ],
+        "sha256": "ef785cc716f6d178c6d02fe34e6624464a5eaa59b00b0bda188c255a9edf907a"
+      }
+    ]
+  },
+  "Puzzle Bobble (Game Gear)": {
+    "folder": "Puzzle Bobble (Game Gear)",
+    "screenshot": true,
+    "extras": {
+      "Puzzle Bobble.m3u": "2ea6a32e327a8073ee0ad6fb3aca29088805400a89fefa5f97acba8876127601",
+      "Puzzle Bobble.png": "23c17c3d567417a8ea3261ae90f65f96acbfff51020f79d71d32b4d1b2e6eb62",
+      "Puzzle Bobble.txt": "462263d4c43fe9aedb8f9b8ed7736c933a7c104579b1436349ed0e2f14bb096d"
+    },
+    "tracks": [
+      {
+        "id": 1,
+        "filename": "01 Intro.vgz",
+        "gd3": [
+          "Intro",
+          "タイトルデモ～Ready?Go!",
+          "Puzzle Bobble",
+          "パズルボブル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Kazuko Umino, Fumito Tamayama (arrangement)",
+          "海野和子, Fumito Tamayama（編曲）",
+          "1996-08-02",
+          "sherpa",
+          "Puzzle Bobble (GG)BGM_01.vgm"
+        ],
+        "sha256": "bc298e6275554aab045788fe8fd26dfe55d88d49234a522bc68698986cd58645"
+      },
+      {
+        "id": 2,
+        "filename": "02 Let's Go to Pao Pao Island!.vgz",
+        "gd3": [
+          "Let's Go to Pao Pao Island!",
+          "パオパオ島へ行こう！",
+          "Puzzle Bobble",
+          "パズルボブル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Kazuko Umino, Fumito Tamayama (arrangement)",
+          "海野和子, Fumito Tamayama（編曲）",
+          "1996-08-02",
+          "sherpa",
+          "Puzzle Bobble (GG)BGM_07.vgm"
+        ],
+        "sha256": "01adb8bf4ce5a096e5ef043a86306cf8dcda5ead949b8d4b185f61f5f3c1d745"
+      },
+      {
+        "id": 3,
+        "filename": "03 Stage Clear.vgz",
+        "gd3": [
+          "Stage Clear",
+          "クリア",
+          "Puzzle Bobble",
+          "パズルボブル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Kazuko Umino, Fumito Tamayama (arrangement)",
+          "海野和子, Fumito Tamayama（編曲）",
+          "1996-08-02",
+          "sherpa",
+          "Puzzle Bobble (GG)BGM_02.vgm"
+        ],
+        "sha256": "cd76a29bab43ea33be21f5cafc7ce2f95f09951851b71c0af977c9d7cf70f9db"
+      },
+      {
+        "id": 4,
+        "filename": "04 Super Drunk.vgz",
+        "gd3": [
+          "Super Drunk",
+          "スーパードランク",
+          "Puzzle Bobble",
+          "パズルボブル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Kazuko Umino, Fumito Tamayama (arrangement)",
+          "海野和子, Fumito Tamayama（編曲）",
+          "1996-08-02",
+          "sherpa",
+          "Puzzle Bobble (GG)BGM_06.vgm"
+        ],
+        "sha256": "7112257f6f13f87bbc94dba664d635c49e3e2f00a354c0da34cbff1bfe7791cd"
+      },
+      {
+        "id": 5,
+        "filename": "05 Bubble Bobble Main Theme (Ending).vgz",
+        "gd3": [
+          "Bubble Bobble Main Theme (Ending)",
+          "『バブルボブル』メインテーマ（エンディング）",
+          "Puzzle Bobble",
+          "パズルボブル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Tadashi Kimijima, Fumito Tamayama (arrangement)",
+          "Tadashi Kimijima, Fumito Tamayama（編曲）",
+          "1996-08-02",
+          "sherpa",
+          "Puzzle Bobble (GG)BGM_05.vgm"
+        ],
+        "sha256": "5f4bec66965ed7894a5f907baaf7be431213485992e69401852ef3be56c37a44"
+      },
+      {
+        "id": 6,
+        "filename": "06 Vs Play Mode.vgz",
+        "gd3": [
+          "Vs Play Mode",
+          "対戦モード",
+          "Puzzle Bobble",
+          "パズルボブル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Kazuko Umino, Fumito Tamayama (arrangement)",
+          "海野和子, Fumito Tamayama（編曲）",
+          "1996-08-02",
+          "sherpa",
+          "Puzzle Bobble (GG)BGM_08.vgm"
+        ],
+        "sha256": "c8e5a993588cae0f6d850405222fd10ea53fe18f168bbb0cebbef5e1118e2f18"
+      },
+      {
+        "id": 7,
+        "filename": "07 Challenge Record Mode.vgz",
+        "gd3": [
+          "Challenge Record Mode",
+          "記録に挑戦",
+          "Puzzle Bobble",
+          "パズルボブル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Kazuko Umino, Fumito Tamayama (arrangement)",
+          "海野和子, Fumito Tamayama（編曲）",
+          "1996-08-02",
+          "sherpa",
+          "Puzzle Bobble (GG)BGM_09.vgm"
+        ],
+        "sha256": "ece4c60bc383b132b0ea4e1d7bc5f1e564a36e89cd9e27b5993b01a1e11a66d4"
+      },
+      {
+        "id": 8,
+        "filename": "08 Continue.vgz",
+        "gd3": [
+          "Continue",
+          "コンティニュー",
+          "Puzzle Bobble",
+          "パズルボブル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Kazuko Umino, Fumito Tamayama (arrangement)",
+          "海野和子, Fumito Tamayama（編曲）",
+          "1996-08-02",
+          "sherpa",
+          "Puzzle Bobble (GG)BGM_04.vgm"
+        ],
+        "sha256": "e5cbb9a37567c90d9c05cbd5a68e269ed0b9cb39d1843ba3c4f2b662e215c3cc"
+      },
+      {
+        "id": 9,
+        "filename": "09 Game Over.vgz",
+        "gd3": [
+          "Game Over",
+          "ゲームオーバー",
+          "Puzzle Bobble",
+          "パズルボブル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Kazuko Umino, Fumito Tamayama (arrangement)",
+          "海野和子, Fumito Tamayama（編曲）",
+          "1996-08-02",
+          "sherpa",
+          "Puzzle Bobble (GG)BGM_03.vgm"
+        ],
+        "sha256": "e18181ba389b4a1cec4df7180f548993c0e4e945713f56acbe359b906fb1bc2c"
+      },
+      {
+        "id": 10,
+        "filename": "10 Unused.vgz",
+        "gd3": [
+          "Unused",
+          "未使用曲",
+          "Puzzle Bobble",
+          "パズルボブル",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Kazuko Umino, Fumito Tamayama (arrangement)",
+          "海野和子, Fumito Tamayama（編曲）",
+          "1996-08-02",
+          "sherpa",
+          "Puzzle Bobble (GG)BGM_10.vgm"
+        ],
+        "sha256": "07a378b78c0b62d2031c254409c441736e84fb9e7794f8a59a79812a7a895741"
+      }
+    ]
+  },
+  "Shikinjo (Game Gear)": {
+    "folder": "Shikinjo (Game Gear)",
+    "screenshot": false,
+    "extras": {
+      "Shikinjo.m3u": "fcc8063770b76466ed412401088b882b441f609e3b0a7f3099fbf7a2f9505853",
+      "Shikinjo.txt": "3b77d1bdcdf78d6ee84c70ab6d7bc707ae114d5d3e3e6d590c67c8df58ac7655"
+    },
+    "tracks": [
+      {
+        "id": 1,
+        "filename": "01 Title.vgz",
+        "gd3": [
+          "Title",
+          "タイトル",
+          "Shikinjo",
+          "紫禁城",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "",
+          "",
+          "1991-04-26",
+          "sherpa",
+          "Shikinjou (GG)BGM_optimized_01.vgm"
+        ],
+        "sha256": "9b772eef5d2654f625cc5a13627d2c1c3747519d9d7a17c180e64e69c32bd795"
+      },
+      {
+        "id": 2,
+        "filename": "02 Puzzle Theme A.vgz",
+        "gd3": [
+          "Puzzle Theme A",
+          "パズル曲 A",
+          "Shikinjo",
+          "紫禁城",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "",
+          "",
+          "1991-04-26",
+          "sherpa",
+          "Shikinjou (GG)BGM_optimized_02.vgm"
+        ],
+        "sha256": "25460c806ec3826725b858e7b5f32614463daf7f3309728c2103dd3f44bd5b8d"
+      },
+      {
+        "id": 3,
+        "filename": "03 Round Clear.vgz",
+        "gd3": [
+          "Round Clear",
+          "ラウンドクリア",
+          "Shikinjo",
+          "紫禁城",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "",
+          "",
+          "1991-04-26",
+          "sherpa",
+          "Shikinjou (GG)BGM_optimized_08.vgm"
+        ],
+        "sha256": "f3b74fe951ae756b27111bcff078511471964a798994a6f7b2ebd6d02a18319e"
+      },
+      {
+        "id": 4,
+        "filename": "04 Cutscene.vgz",
+        "gd3": [
+          "Cutscene",
+          "デモ",
+          "Shikinjo",
+          "紫禁城",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "",
+          "",
+          "1991-04-26",
+          "sherpa",
+          "Shikinjou (GG)BGM_optimized_06.vgm"
+        ],
+        "sha256": "a4f455fc6ba382e5a2c1563f19d025e4864e930369761b267dd043284c2dc96f"
+      },
+      {
+        "id": 5,
+        "filename": "05 Puzzle Theme B.vgz",
+        "gd3": [
+          "Puzzle Theme B",
+          "パズル曲 B",
+          "Shikinjo",
+          "紫禁城",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "",
+          "",
+          "1991-04-26",
+          "sherpa",
+          "Shikinjou (GG)BGM_optimized_03.vgm"
+        ],
+        "sha256": "33d05f5448d7380fe78d286feede8818541351f16e21ded606c76268990e8417"
+      },
+      {
+        "id": 6,
+        "filename": "06 Puzzle Theme C.vgz",
+        "gd3": [
+          "Puzzle Theme C",
+          "パズル曲 C",
+          "Shikinjo",
+          "紫禁城",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "",
+          "",
+          "1991-04-26",
+          "sherpa",
+          "Shikinjou (GG)BGM_optimized_04.vgm"
+        ],
+        "sha256": "aa9c6bba98bc5dd97a4487cfb00a4a483e4b85bb86aedc0438f5f2913c304df0"
+      },
+      {
+        "id": 7,
+        "filename": "07 Ending.vgz",
+        "gd3": [
+          "Ending",
+          "エンディング",
+          "Shikinjo",
+          "紫禁城",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "",
+          "",
+          "1991-04-26",
+          "sherpa",
+          "Shikinjou (GG)BGM_optimized_05.vgm"
+        ],
+        "sha256": "8fb9e4168ed14e88a8c7121af189960286776d6bc01f6909608c73a04d874b2b"
+      },
+      {
+        "id": 8,
+        "filename": "08 Game Over.vgz",
+        "gd3": [
+          "Game Over",
+          "ゲームオーバー",
+          "Shikinjo",
+          "紫禁城",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "",
+          "",
+          "1991-04-26",
+          "sherpa",
+          "Shikinjou (GG)BGM_optimized_07.vgm"
+        ],
+        "sha256": "bd9948a739467bbf451cc3f2d0ac64a55da0ddb219987b459886f0dc319ba50a"
+      }
+    ]
+  },
+  "Tempo Jr. (Game Gear)": {
+    "folder": "Tempo Jr. (Game Gear)",
+    "screenshot": true,
+    "extras": {
+      "Tempo Jr..m3u": "5fb2cbe32e8d9db6ebd9768dff87b911ef076ccf33b84eba65e3170cf3785945",
+      "Tempo Jr..png": "2b98c3f55797fba76bb4023ef589d0e0617ce807de157b7a494b17f23ea2b7eb",
+      "Tempo Jr..txt": "c84e05d6e8bd305b3d58c5df3a1a6925f7069db2e00470f58187260c5c253cef"
+    },
+    "tracks": [
+      {
+        "id": 1,
+        "filename": "01 Tempo (Make It Funky).vgz",
+        "gd3": [
+          "Tempo (Make It Funky)",
+          "タイトル",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_24.vgm"
+        ],
+        "sha256": "5f07909208025913472d1546aeadbdbf8cb3481ed6db40103c8a4dddc5b84ab7"
+      },
+      {
+        "id": 2,
+        "filename": "02 Menu.vgz",
+        "gd3": [
+          "Menu",
+          "メニュー",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_21.vgm"
+        ],
+        "sha256": "27259deeedad5db3ef81e781c38869579991dfa87c6e66c6dabf95ca68685a0f"
+      },
+      {
+        "id": 3,
+        "filename": "03 Major Minor Show.vgz",
+        "gd3": [
+          "Major Minor Show",
+          "メジャー・マイナー・ショー",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_10.vgm"
+        ],
+        "sha256": "e713a8c93f15a244e307a22f3b46f945f44b27d6a8318523b7658150be5bcdac"
+      },
+      {
+        "id": 4,
+        "filename": "04 Inner City Performance.vgz",
+        "gd3": [
+          "Inner City Performance",
+          "インナーシティ",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_03.vgm"
+        ],
+        "sha256": "cedd36a66ea5cce85cbe7a2eb5b6917f30fa5c8ec5961dff973e7ce3e49b1f0d"
+      },
+      {
+        "id": 5,
+        "filename": "05 Dance Attack.vgz",
+        "gd3": [
+          "Dance Attack",
+          "ダンスアタック",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_01.vgm"
+        ],
+        "sha256": "30657f8bae8adf2146b5f558cf16164ab70080a5785d2bb6ce290b299557070f"
+      },
+      {
+        "id": 6,
+        "filename": "06 Success.vgz",
+        "gd3": [
+          "Success",
+          "成功",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_07.vgm"
+        ],
+        "sha256": "6ab4b72ea5c0b20a3e1c3e6cdaaca229c7d4848c2bd33809ca568d8b0c0a0886"
+      },
+      {
+        "id": 7,
+        "filename": "07 Boss.vgz",
+        "gd3": [
+          "Boss",
+          "ボス",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_22.vgm"
+        ],
+        "sha256": "2e7356d8875ae93bba2fe5ed13f02b84ee472f2bc56fc3c7dc92dd5d8485dbee"
+      },
+      {
+        "id": 8,
+        "filename": "08 Baff Da' Clown's Victory Dance.vgz",
+        "gd3": [
+          "Baff Da' Clown's Victory Dance",
+          "ピエロの勝利ダンス",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_12.vgm"
+        ],
+        "sha256": "86f2dc220e7655a425ee0bf0341b24d820685e40a129a08d4c70a5b199688f8b"
+      },
+      {
+        "id": 9,
+        "filename": "09 Sound Trace Game.vgz",
+        "gd3": [
+          "Sound Trace Game",
+          "サウンドトレースゲーム",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_05.vgm"
+        ],
+        "sha256": "366e874ea06a3b8023299a98668e25346063fe4ac6e11b136eebd1400aed0dad"
+      },
+      {
+        "id": 10,
+        "filename": "10 Through the Woodwinds Performance.vgz",
+        "gd3": [
+          "Through the Woodwinds Performance",
+          "木管楽器の森",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_04.vgm"
+        ],
+        "sha256": "ab86844f3635b31976d7efece5326df295f72a14464cafba17bcdd8e99e039e0"
+      },
+      {
+        "id": 11,
+        "filename": "11 Hit & Hit.vgz",
+        "gd3": [
+          "Hit & Hit",
+          "ヒット＆ヒット",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_26.vgm"
+        ],
+        "sha256": "619e45d349147b62f04a12f6a93ac6fe1b3b4e4e6325bcb6c4704188ab3d9dbf"
+      },
+      {
+        "id": 12,
+        "filename": "12 Winter Wonderland Performance.vgz",
+        "gd3": [
+          "Winter Wonderland Performance",
+          "冬のワンダーランド",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_18.vgm"
+        ],
+        "sha256": "b6385199427de14c27e9376269c1d5db63183c7e9f47cc20d2f4387e82e7d691"
+      },
+      {
+        "id": 13,
+        "filename": "13 Night Lights Performance.vgz",
+        "gd3": [
+          "Night Lights Performance",
+          "ナイトライト",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_09.vgm"
+        ],
+        "sha256": "c2829b012a861ce2946cef88355ef3b62b25b6f093e940ebf752a405abc74838"
+      },
+      {
+        "id": 14,
+        "filename": "14 Buzzelle's Victory Dance.vgz",
+        "gd3": [
+          "Buzzelle's Victory Dance",
+          "バゼルの勝利ダンス",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_14.vgm"
+        ],
+        "sha256": "3e4aaf5de0dca414c41109e19804d773c3a7881c51004735909fe76b71df9f5b"
+      },
+      {
+        "id": 15,
+        "filename": "15 Final Showdown Performance.vgz",
+        "gd3": [
+          "Final Showdown Performance",
+          "最終決戦",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_27.vgm"
+        ],
+        "sha256": "12561ed5407b820227647c2024cbdaf76df0fba233a978a7709414cac10d2a2b"
+      },
+      {
+        "id": 16,
+        "filename": "16 Zenza's Victory Dance.vgz",
+        "gd3": [
+          "Zenza's Victory Dance",
+          "ゼンザの勝利ダンス",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_16.vgm"
+        ],
+        "sha256": "4589cea98c44074d3f2c2362d8a8cb641408148f07eb486e8280ece1c1f296ab"
+      },
+      {
+        "id": 17,
+        "filename": "17 Congratulations!.vgz",
+        "gd3": [
+          "Congratulations!",
+          "おめでとう！",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_06.vgm"
+        ],
+        "sha256": "cc50e67211b45aed773af95ddb5f2ac8ae53ab4b5d5a650b332f5b59be1281cc"
+      },
+      {
+        "id": 18,
+        "filename": "18 Staff.vgz",
+        "gd3": [
+          "Staff",
+          "スタッフロール",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_23.vgm"
+        ],
+        "sha256": "6a4e8740d20d645c90456f6fbe27b1fafb7ff2026cad3c64fa856257646d4138"
+      },
+      {
+        "id": 19,
+        "filename": "19 Game Over.vgz",
+        "gd3": [
+          "Game Over",
+          "ゲームオーバー",
+          "Tempo Jr.",
+          "テンポ JR.",
+          "Sega Game Gear",
+          "セガゲームギア",
+          "Keisuke Nishino (sound), Hiroyuki Hamada (32X original)",
+          "Keisuke Nishino, Hiroyuki Hamada",
+          "1995-04-28",
+          "sherpa",
+          "Tempo Jr. (GG)BGM_19.vgm"
+        ],
+        "sha256": "b86edd3fad80defd4c257a22e5181e0fa873b028c37ea87842652e43195a20fa"
+      }
+    ]
+  },
+  "Whale's Voyage (IBM PC, OPL2)": {
+    "folder": "Whale's Voyage (IBM PC, OPL2)",
+    "screenshot": true,
+    "extras": {
+      "Whale's Voyage.m3u": "a2c3b5ba1306a7420a1c2a282abd2f2a571ff58c3e5bdb6f50eeb78cfc7cf2c4",
+      "Whale's Voyage.png": "1f7c3eaedb727b23f28d220723cab6d852a243e698d229107533e4a2fe39d979",
+      "Whale's Voyage.txt": "eb8ad70f7c1df347c20b3946aa51d82a76308ed9ef84f9f31a635306c202380e"
+    },
+    "tracks": [
+      {
+        "id": 1,
+        "filename": "01 NEO Title Remix (Floppy Logo).vgz",
+        "gd3": [
+          "NEO Title Remix (Floppy Logo)",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "NEOINTRO.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "6e7c40cefdca3756232b96556ff65e7b2489eb835d94da2919adb4499ab38bbd"
+      },
+      {
+        "id": 2,
+        "filename": "02 The Whale's Scream (Floppy Opening).vgz",
+        "gd3": [
+          "The Whale's Scream (Floppy Opening)",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "INTRO.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "8872e30440f052ee53f3738e3a45b68de1f79f8f9303f621cb90824303904514"
+      },
+      {
+        "id": 3,
+        "filename": "03 BootMusic (Selection).vgz",
+        "gd3": [
+          "BootMusic (Selection)",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "SELECT.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "509edbe414cc7a2120ce0e04fcafd27357c4898548eb5d90d32130b8d94811c2"
+      },
+      {
+        "id": 4,
+        "filename": "04 Character Creation.vgz",
+        "gd3": [
+          "Character Creation",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "WVCHRED.HSN. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "eb98d6d70a68a86cd0c66da449038467f6189281ae9e324bb0991c4306f73fc2"
+      },
+      {
+        "id": 5,
+        "filename": "05 Glider Flight.vgz",
+        "gd3": [
+          "Glider Flight",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "WVGLIDER.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "6da23f816b4afc2b98b27ac3845e00c55abdfc0089b44875dece0e330ec4a2f5"
+      },
+      {
+        "id": 6,
+        "filename": "06 Space Battle.vgz",
+        "gd3": [
+          "Space Battle",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "SPACEBAT.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "87e5d599b11e723f61821c6d34c4b756a8f85eaef22cd42d3803d66e804667d3"
+      },
+      {
+        "id": 7,
+        "filename": "07 Painful Emptyness.vgz",
+        "gd3": [
+          "Painful Emptyness",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "EMPTYNES.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "8776f7a32df56a0cd46099a85bcabff6c243dfd1a3903f2295b2d101444e9b67"
+      },
+      {
+        "id": 8,
+        "filename": "08 Lapis.vgz",
+        "gd3": [
+          "Lapis",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "PLTHEME0.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "9893b9512d86a9f99fb5d5266d726b1f9e05182562f6c413391ffd830ddaceb5"
+      },
+      {
+        "id": 9,
+        "filename": "09 It's Battle Time.vgz",
+        "gd3": [
+          "It's Battle Time",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "FIGHT.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "8fc2291ba6dfd0ed3902c2431eae15459c2f15813770fac47e309922084a70e2"
+      },
+      {
+        "id": 10,
+        "filename": "10 Arboris.vgz",
+        "gd3": [
+          "Arboris",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "PLTHEME1.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "e1b4013ba6ee598f192a60ed9b8e976f02026f829150a8ca8a228b3b58672c49"
+      },
+      {
+        "id": 11,
+        "filename": "11 Castra.vgz",
+        "gd3": [
+          "Castra",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "PLTHEME2.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "098e5293d33e98bdd12636b7bc35e970179c77003c19e54dee1988e5ce4a2266"
+      },
+      {
+        "id": 12,
+        "filename": "12 Sky Boulevard.vgz",
+        "gd3": [
+          "Sky Boulevard",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "PLTHEME3.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "a4d455840d87f8b2d8f15e8f8abdd73f509b3371d97f37224b08938d3624ad8b"
+      },
+      {
+        "id": 13,
+        "filename": "13 Nedax.vgz",
+        "gd3": [
+          "Nedax",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "PLTHEME4.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "fa10d4264337b140486d1414914e69be263969694d80976cd75ba6246505bfdd"
+      },
+      {
+        "id": 14,
+        "filename": "14 Louis 17.vgz",
+        "gd3": [
+          "Louis 17",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "PLTHEME5.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "f42c15afc145a497938a8b8cc0fc31bc8df71907dd6f6ebfb7f81d24c7c48320"
+      },
+      {
+        "id": 15,
+        "filename": "15 Inoid.vgz",
+        "gd3": [
+          "Inoid",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "PLTHEME6.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "e98d22f25132f31050ebf30219cc37c3fb2f73862fe5946ad45fe2ba816fed04"
+      },
+      {
+        "id": 16,
+        "filename": "16 Lost Spaceship.vgz",
+        "gd3": [
+          "Lost Spaceship",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "PLTHEME7.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "8409471ffe469699a501e87b33611ea325c2332360bd7651c8bc8d5c3e5c01b3"
+      },
+      {
+        "id": 17,
+        "filename": "17 The Bomb Is Started.vgz",
+        "gd3": [
+          "The Bomb Is Started",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "WVBOMBE.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "ae4397bbc4fac1f3195b5da48edfd35b7c0c09c89c86bdb6773b2c42f8663028"
+      },
+      {
+        "id": 18,
+        "filename": "18 Fantasy (Ending).vgz",
+        "gd3": [
+          "Fantasy (Ending)",
+          "",
+          "Whale's Voyage",
+          "",
+          "IBM PC / AT",
+          "",
+          "Hannes Seifert",
+          "",
+          "1993",
+          "denjhang",
+          "OUTRO.HSC. Original DOS FM driver, OPL2."
+        ],
+        "sha256": "2ef0fcb39512d2d1aee0cbe41240e4bbc1f5a1a1ab03f59f2dc43f895001c45d"
+      }
+    ]
   }
 }

@@ -4,7 +4,7 @@
 
 ## VGM 曲包与工具
 
-v0.2.0 提供 18 个曲包，合计 393 个音乐与音效条目。各包包含 VGZ、M3U、英文说明和截图。播放时请先解压，再打开 M3U。各版音源和音效分开打包。
+[v0.3.0](https://github.com/denjhang/vgm_dump/releases/tag/v0.3.0) 新增 15 个曲包，共 224 个音乐与音效条目，涵盖 Game Gear、DOS、MSX2 和《If》的五种版本及改编。早期的 18 个曲包仍可从 [v0.2.0](https://github.com/denjhang/vgm_dump/releases/tag/v0.2.0) 下载。解压后用支持 VGM 的播放器打开 M3U。每包附英文说明，部分附截图。
 
 使用 Python 3.10 或更高版本。以下命令从仓库根目录运行。
 
@@ -14,7 +14,7 @@ python scripts/vgmkit verify Lagrange_Point_Music_Player_MSX2.zip
 python scripts/vgmkit extract lag LAGRANGEPOINT_MusicPlayer.dsk out-lag
 ```
 
-核对及重打包支持全部 18 套。独立提取支持 5 款游戏的 6 套输出，详见 [工具说明与版本范围](docs/vgmkit.md)。
+核对及重打包支持 33 套、617 个条目。独立提取支持 7 款游戏的 8 套输出，含 GG《饿狼传说 Special》和使用 GG2SMS v1 驱动的《GG Aleste 3》。详见 [工具说明与版本范围](docs/vgmkit.md)。
 
 ## Mapper 666 与 NSF
 

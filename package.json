@@ -1,6 +1,6 @@
 {
   "name": "vgm-dump",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "description": "VGM capture and package verification, Mapper 666 diagnostics and NSF export",

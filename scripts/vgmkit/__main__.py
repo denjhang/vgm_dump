@@ -17,6 +17,8 @@ revisions = {
     "cho": "61e12dd940b25a90c4fd06533358b8de5408696fda6de3eac467f4dc32a035f9",
     "ct": "94f52e9cfc55af7394a042827abc5e9a13c0567bef186ca1db71464d54d33a12",
     "ff": "ef41cbc56139aa2484d371872b68a30f30f009ce1c23cd03e0ff80f8478fa929",
+    "ffs": "e7b53995690c55dbb1fbe95349a0dce5fe3ed6106d5610d1cd394f93dda43fea",
+    "gga3": "9fdfba84bbd953e0126c4eb2fb7947c3bb70d536dc1722f38cb339993a4b16c0",
 }
 
 
@@ -38,7 +40,9 @@ def read_input(key, path):
                 if (
                     i.filename.split("/")[-1] == "testrom.bin"
                     if key == "ct"
-                    else i.filename.lower().endswith(".rom")
+                    else i.filename.lower().endswith(
+                        {"ffs": ".gg", "gga3": ".sms"}.get(key, ".rom")
+                    )
                 )
             ]
             require(
@@ -101,7 +105,11 @@ def extract(kind, path, out):
     key = kind.split("-")[0]
     rom = read_input(key, path)
     require(not out.exists(), "Choose a new output directory")
-    if key in ("ct", "ff"):
+    if key in ("ffs", "gga3"):
+        import gamegear
+
+        it = gamegear.dump(key, rom, catalog[key]["tracks"])
+    elif key in ("ct", "ff"):
         import xgm
 
         it = xgm.dump(key, rom)
@@ -142,16 +150,24 @@ def verify(z):
         require(len(hits) == 1, "Expected one " + ext)
         return z.read(hits[0])
 
-    require(single(".png").startswith(b"\x89PNG\r\n\x1a\n"), "Bad PNG")
+    has_png = any(n.lower().endswith(".png") for n in names)
+    if has_png:
+        require(single(".png").startswith(b"\x89PNG\r\n\x1a\n"), "Bad PNG")
     single(".txt").decode("ascii")
     playlist = single(".m3u").decode("ascii").splitlines()
     require(
         sorted(n for n in names if n.endswith(".vgz")) == playlist
-        and len(names) == len(playlist) + 3,
+        and len(names) == len(playlist) + 2 + has_png,
         "Unexpected files or playlist order",
     )
     candidates = [
-        v for v in catalog.values() if [t["filename"] for t in v["tracks"]] == playlist
+        v for v in catalog.values()
+        if v.get("screenshot", True) == has_png
+        and [t["filename"] for t in v["tracks"]] == playlist
+        and all(
+            name in names and sha(z.read(name)) == digest
+            for name, digest in v.get("extras", {}).items()
+        )
     ]
     for n, name in enumerate(playlist):
         b, h = decode(z.read(name))
@@ -171,7 +187,7 @@ def main():
     sub = parser.add_subparsers(required=True, dest="action")
     e = sub.add_parser("extract", help="Export a supported local game image")
     e.add_argument(
-        "kind", choices=["lag", "lilly", "cho-original", "cho-arranged", "ct", "ff"]
+        "kind", choices=["lag", "lilly", "cho-original", "cho-arranged", "ct", "ff", "ffs", "gga3"]
     )
     e.add_argument("image", type=Path)
     e.add_argument("output", type=Path)
